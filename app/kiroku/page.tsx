@@ -6,7 +6,7 @@ import KirokuClient from "./KirokuClient";
 export const metadata = {
   title: "Kiroku — Minimalist Living Library & Distraction-Free Workspace",
   description:
-    "Where speed meets serenity for your writing, organization, and ideas. A high-speed living library and distraction-free rich text editor.",
+    "A minimalist, high-speed living library for writing, organization, and ideas. No clutter. Instant markdown rendering, KaTeX math, and seamless edge persistence. Try free at app.kiroku.xyz.",
 };
 
 export default function KirokuLanding() {
