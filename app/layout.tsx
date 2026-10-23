@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Source_Serif_4, JetBrains_Mono } from "next/font/google";
+import { cookies, headers } from "next/headers";
 import "./globals.css";
 import SmoothScroll from "./components/SmoothScroll";
-
 import Sidebar from "./components/Sidebar";
+import { resolveLocale, getDictionaries } from "@/i18n/server";
+import { I18nProvider } from "@/i18n/context";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -89,20 +91,39 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // ── Resolve locale (edge middleware already set x-locale + cookie) ──────────
+  const cookieStore = await cookies();
+  const reqHeaders = await headers();
+  const locale = resolveLocale(
+    cookieStore.get("NEXT_LOCALE")?.value ?? reqHeaders.get("x-locale")
+  );
+
+  // ── Load all shared namespaces needed by shell components (Sidebar, Footer) ─
+  // getDictionaries runs in parallel — non-blocking
+  const dict = await getDictionaries(locale, ["common", "home", "pin-tube", "kiroku"]);
+
   return (
-    <html lang="en">
+    <html lang={locale}>
       <body
         className={`${playfair.variable} ${sourceSerif.variable} ${jetbrainsMono.variable} antialiased bg-white text-black font-serif`}
       >
-        <Sidebar />
-        <div className="md:pl-16 transition-[padding] duration-300 min-h-screen flex flex-col">
-          <SmoothScroll>{children}</SmoothScroll>
-        </div>
+        {/*
+          I18nProvider wraps the whole app so the LanguageSwitcher and Sidebar
+          can react to live locale changes without a full page reload.
+          Server Components (page.tsx, Hero, Header, Footer) don't use this
+          context — they pass translated strings as plain props.
+        */}
+        <I18nProvider initialLocale={locale} initialDict={dict}>
+          <Sidebar />
+          <div className="md:pl-16 transition-[padding] duration-300 min-h-screen flex flex-col">
+            <SmoothScroll>{children}</SmoothScroll>
+          </div>
+        </I18nProvider>
       </body>
     </html>
   );

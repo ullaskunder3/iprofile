@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "featuredTag": "Featured by Google",
+    "featuredLink": "Pin-Tube · Chrome Web Store →",
+    "titleLine1": "Simple software,",
+    "titleLine2": "Thoughtfully",
+    "titleLine3": "Crafted.",
+    "badge": "Portfolio 2026",
+    "description": "A curated collection of lightweight, focused tools — crafted to simplify workflows and ship ideas faster.",
+    "exploreBtn": "Explore Projects",
+    "githubBtn": "View on GitHub"
+  },
+  "stats": {
+    "installsLabel": "Total Installs",
+    "installsSub": "All-time · Chrome Web Store",
+    "activeLabel": "Active Users",
+    "activeSub": "Last 30 days · +383% MoM",
+    "newLabel": "New Installs",
+    "newSub": "Last 30 days · +29% vs prev"
+  },
+  "works": {
+    "heading": "Selected Works",
+    "counter": "01 / 04",
+    "viewProject": "View Project",
+    "items": {
+      "mypropad": {
+        "desc": "The trackpad you already own. Control your computer effortlessly from your mobile browser with zero mobile apps to install."
+      },
+      "kanade": {
+        "desc": "A synthesizer and AI musical duet assistant designed to guarantee that there are no wrong notes."
+      },
+      "pin-tube": {
+        "desc": "A native-feeling Chrome extension that adds a pin icon directly inside the YouTube player and eradicates doom-scrolling distractions."
+      },
+      "phys-daily": {
+        "desc": "Gamified physics challenges — high-stakes, real-time problem sets."
+      }
+    }
+  },
+  "journal": {
+    "heading": "Journal",
+    "viewAll": "All Entries →",
+    "items": {
+      "0": {
+        "date": "Apr 23, 2026",
+        "title": "Shipping PhysDaily: A Solo Engineer's Blueprint"
+      },
+      "1": {
+        "date": "Jun 1, 2026",
+        "title": "Building Pin-Tube: How I Created a Chrome Extension to Pin YouTube Videos and Stop Doomscrolling"
+      }
+    }
+  },
+  "projects": {
+    "sectionTag": "Open Source",
+    "sectionTitle": "Our Tools",
+    "sectionDesc": "Each project is crafted to solve a real problem — small, focused, and open source.",
+    "roles": {
+      "Creator / Lead Developer": "Creator / Lead Developer",
+      "Creator / Developer": "Creator / Developer",
+      "Lead Developer": "Lead Developer",
+      "Fullstack Developer": "Fullstack Developer"
+    },
+    "items": {
+      "kiroku": {
+        "tagline": "Minimalist Living Library & Distraction-Free Workspace",
+        "desc": "A minimalist, high-speed living library for writing, organization, and ideas. No clutter. Instant markdown rendering, KaTeX math, and seamless edge persistence.",
+        "details": "Kiroku is a live, minimalist living library engineered for technical teams, documentation authors, and personal knowledge bases. Available free at app.kiroku.xyz — no account needed. Features sub-millisecond edge sync, dynamic caret physics, KaTeX math, Mermaid diagrams, and a structured 4-tier knowledge hierarchy. Featured on Product Hunt."
+      },
+      "mypropad": {
+        "tagline": "Turn your phone into a high-precision trackpad",
+        "desc": "The trackpad you already own. Control your computer effortlessly from your mobile browser with zero mobile apps to install.",
+        "details": "MyProPad turns your smartphone into a high-precision virtual trackpad for your desktop with zero mobile apps to install. Built with a Go server driving Linux kernel uinput subsystem, 120Hz WebSocket motion engine, instant QR code pairing, and native multi-touch gestures."
+      },
+      "kanade": {
+        "tagline": "Zero-Frustration Synthesizer & AI Composer",
+        "desc": "A synthesizer and AI musical duet assistant designed to guarantee that there are no wrong notes.",
+        "details": "Kanade is a highly specialized ringtone synthesizer and AI composer. Designed on the philosophy that 'there are no wrong notes,' it maps your keyboard strictly to curated musical scales like Hirajōshi so every keypress sounds beautiful. It also features a bilingual Markov Chain AI composer for real-time duets, pure synthesis at 432 Hz, and high-speed WAV exports, all running seamlessly in the browser."
+      },
+      "pin-tube": {
+        "tagline": "The Smart YouTube Pinner",
+        "desc": "A native-feeling Chrome extension that adds a pin icon directly inside the YouTube player and eradicates doom-scrolling distractions.",
+        "details": "Pin-Tube is a smart Chrome Extension engineered to stop doom-scrolling and keep track of videos. It injects a pushpin button into the player, hides Shorts and tag chips, and remembers exactly where you left off. Featured by Google on the Chrome Web Store."
+      },
+      "darvin-ide": {
+        "tagline": "Plug-and-play modern C++/Qt IDE",
+        "desc": "A beginner-friendly desktop IDE that lets you write and run C, C++, and SDL3 programs instantly—no compiler setup required.",
+        "details": "Darvin is designed to bring back the 'just works' experience for students. It eliminates the friction of setting up include paths, library linking, and environment variables, allowing students to focus on coding from minute one."
+      },
+      "swidomark": {
+        "tagline": "Minimal SvelteKit Markdown Editor",
+        "desc": "A lightweight live Markdown editor built with SvelteKit and Tauri — featuring instant preview, clipboard support, and local storage persistence.",
+        "details": "SwidoMark pairs SvelteKit's reactive speed with Tauri's lightweight native shell. The result is a Markdown editor that launches instantly, previews in real time, and uses a fraction of the memory an Electron app would. Built for developers and writers who value focus over features."
+      },
+      "turai-blog": {
+        "tagline": "Local-First Blog Writing App",
+        "desc": "A lightweight, local blog writing app built with Tauri and React — replacing the old terminal-and-VS-Code workflow with an intuitive, interactive editor.",
+        "details": "Turai Blog replaces the friction of creating blog posts through the terminal with a clean, purpose-built editor. Manage posts, preview content, and attach cover images — all in a fast, local environment powered by Tauri and React."
+      },
+      "phys-daily": {
+        "tagline": "The Physics Bowl",
+        "desc": "Gamified physics challenges — high-stakes, real-time problem sets.",
+        "details": "PhysDaily is a physics challenge app designed to sharpen your mind."
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "tag": "Destacado en Chrome Web Store",
+    "title": "Pin-Tube.",
+    "subtitle": "Nunca más pierdas un video.",
+    "description": "Una extensión de Chrome inteligente y con sensación nativa que coloca un simple icono de chincheta directamente dentro del reproductor de videos de YouTube. Mantén tus videos a mano sin llenar tus marcadores y oculta permanentemente las secciones de Shorts y las etiquetas de recomendación para dejar de hacer doom-scrolling.",
+    "cta": "Consíguelo en Chrome Web Store"
+  },
+  "frustration": {
+    "title": "El problema",
+    "lostVideosTitle": "Videos perdidos:",
+    "lostVideosDesc": "Veías un video, cerrabas el portátil y luego te costaba encontrarlo de nuevo. Usar los marcadores del navegador era engorroso, requería demasiados clics y llenaba tu barra de marcadores.",
+    "doomscrollingTitle": "Doom-scrolling:",
+    "doomscrollingDesc": "La página de inicio de YouTube está llena de secciones de \"Shorts\" que te distraen y te atrapan en un desplazamiento infinito, además de etiquetas de recomendación que nunca usas."
+  },
+  "plan": {
+    "title": "El plan",
+    "item1": "Colocar un simple icono de chincheta directamente dentro del reproductor de videos de YouTube.",
+    "item2": "Inyectar una fila pequeña y natural de esos videos fijados en la parte más alta de la página de inicio de YouTube.",
+    "item3": "Agregar una función para ocultar permanentemente los Shorts y las etiquetas.",
+    "item4": "Hacer el código a nivel de \"Ingeniero Senior\": rápido, limpio y minificado para evitar que se copie fácilmente."
+  },
+  "feature1": {
+    "seamlessUiTitle1": "Integración de interfaz",
+    "seamlessUiTitle2": "sin costuras",
+    "seamlessUiDesc": "Escribimos un script inteligente que espera pacientemente a que cargue el reproductor de videos de YouTube e inyecta un botón SVG de chincheta personalizado justo al lado del engranaje de ajustes nativo. Parece que siempre hubiera estado ahí.",
+    "gridParityTitle": "Paridad de cuadrícula dinámica",
+    "gridParityDesc": "Para que la fila de \"Videos fijados\" en la página de inicio parezca nativa, nos conectamos a las variables CSS internas de YouTube y usamos ResizeObserver. Nuestros videos fijados se adaptan y redimensionan sus columnas exactamente cuando se redimensiona la cuadrícula de YouTube, integrándose sin costuras con los modos oscuro/claro nativos."
+  },
+  "feature2": {
+    "smartResumeTitle1": "El motor de",
+    "smartResumeTitle2": "\"reanudación inteligente\"",
+    "smartResumeDesc": "No queríamos simplemente enlazar al video: queríamos que reanudaras exactamente donde lo dejaste. Agregamos oyentes silenciosos a los eventos pause y visibilitychange. En el instante en que pausas o cambias de pestaña, guardamos tu marca de tiempo exacta y la añadimos a la URL del video.",
+    "distractionTitle": "Bloqueo de distracciones",
+    "distractionDesc": "Construimos un menú emergente con interruptores. Cuando están activos, nuestro CSS erradica por completo los detonantes del doom-scrolling: oculta los enlaces de Shorts en la barra lateral, las cuadrículas de Shorts y las etiquetas de recomendación."
+  },
+  "extra": {
+    "tabMgmtTitle": "Gestión inteligente de pestañas",
+    "tabMgmtDesc": "Para evitar abrir pestañas duplicadas de \"Administrar videos\", dimos a la extensión el permiso de pestañas. Un service worker en segundo plano busca inteligentemente entre las pestañas abiertas: si el panel ya está abierto, simplemente lleva tu pantalla hasta él en lugar de abrir otro.",
+    "onboardingTitle": "Incorporación y ofuscación",
+    "onboardingDesc": "Creamos una pantalla de incorporación automática que enseña a los usuarios a fijar videos. Comprimimos el código con Vite y Terser en una sola compilación altamente minificada, protegiendo la lógica y cumpliendo con las políticas de Chrome Web Store."
+  },
+  "privacy": "Política de privacidad"
+}

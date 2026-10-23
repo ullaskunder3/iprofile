@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "tag": "Mis en avant sur le Chrome Web Store",
+    "title": "Pin-Tube.",
+    "subtitle": "Ne perdez plus jamais une vidéo.",
+    "description": "Une extension Chrome intelligente et naturelle qui place une simple icône d'épingle directement dans le lecteur vidéo de YouTube. Gardez vos vidéos à portée de main sans encombrer vos favoris, et masquez définitivement les sections Shorts et les puces de recommandation pour enfin arrêter le défilement compulsif.",
+    "cta": "Disponible sur le Chrome Web Store"
+  },
+  "frustration": {
+    "title": "Le problème",
+    "lostVideosTitle": "Vidéos perdues :",
+    "lostVideosDesc": "Vous regardiez une vidéo, vous fermiez votre ordinateur portable, puis vous peiniez à la retrouver plus tard. Utiliser les favoris du navigateur était fastidieux, demandait trop de clics et encombrait votre barre de favoris.",
+    "doomscrollingTitle": "Défilement compulsif :",
+    "doomscrollingDesc": "La page d'accueil de YouTube est remplie de sections « Shorts » qui vous distraient et vous piègent dans un défilement sans fin, ainsi que de puces de recommandation que vous n'utilisez jamais."
+  },
+  "plan": {
+    "title": "Le plan",
+    "item1": "Placer une simple icône d'épingle directement dans le lecteur vidéo de YouTube.",
+    "item2": "Injecter une petite rangée naturelle de ces vidéos épinglées tout en haut de la page d'accueil de YouTube.",
+    "item3": "Ajouter une fonction pour masquer définitivement les Shorts et les étiquettes.",
+    "item4": "Faire un code de niveau « Ingénieur senior » : rapide, propre et minifié pour empêcher toute copie facile."
+  },
+  "feature1": {
+    "seamlessUiTitle1": "Intégration d'interface",
+    "seamlessUiTitle2": "transparente",
+    "seamlessUiDesc": "Nous avons écrit un script intelligent qui attend patiemment le chargement du lecteur vidéo de YouTube, puis injecte un bouton SVG d'épingle personnalisé juste à côté de l'engrenage des paramètres natif. On croirait qu'il fait partie intégrante de l'interface.",
+    "gridParityTitle": "Parité de grille dynamique",
+    "gridParityDesc": "Pour que la rangée « Vidéos épinglées » de la page d'accueil semble native, nous nous sommes branchés sur les variables CSS internes de YouTube et avons utilisé ResizeObserver. Nos vidéos épinglées adaptent et redimensionnent parfaitement leurs colonnes dès que la grille de YouTube se redimensionne, en s'intégrant naturellement aux modes sombre/clair natifs."
+  },
+  "feature2": {
+    "smartResumeTitle1": "Le moteur de",
+    "smartResumeTitle2": "« reprise intelligente »",
+    "smartResumeDesc": "Plutôt que de simplement renvoyer vers la vidéo, nous voulions que vous repreniez exactement là où vous vous étiez arrêté. Nous avons ajouté des écouteurs silencieux sur les événements pause et visibilitychange. Dès que vous mettez en pause ou changez d'onglet, nous enregistrons votre horodatage exact et l'ajoutons à l'URL de la vidéo.",
+    "distractionTitle": "Blocage des distractions",
+    "distractionDesc": "Nous avons conçu un menu contextuel avec des interrupteurs. Une fois activés, notre CSS éradique totalement les déclencheurs du défilement compulsif : il masque les liens Shorts de la barre latérale, les grilles de Shorts et les puces de recommandation."
+  },
+  "extra": {
+    "tabMgmtTitle": "Gestion intelligente des onglets",
+    "tabMgmtDesc": "Pour éviter d'ouvrir plusieurs onglets « Gérer les vidéos », nous avons accordé à l'extension la permission tabs. Un service worker en arrière-plan recherche intelligemment les onglets ouverts : si le tableau de bord est déjà ouvert, il bascule simplement votre écran vers lui au lieu d'en ouvrir un nouveau.",
+    "onboardingTitle": "Intégration et obfuscation",
+    "onboardingDesc": "Nous avons créé un écran d'intégration automatique qui apprend aux utilisateurs à épingler des vidéos. Nous avons compressé le code avec Vite et Terser en une seule construction hautement minifiée, protégeant la logique tout en restant conforme aux politiques du Chrome Web Store."
+  },
+  "privacy": "Politique de confidentialité"
+}

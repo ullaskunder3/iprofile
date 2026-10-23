@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "首页",
+    "hero": "主页",
+    "projects": "项目",
+    "journal": "日志",
+    "tools": "工具"
+  },
+  "footer": {
+    "tagline": "打造小巧、实用的软件。",
+    "rights": "版权所有。",
+    "connect": "联系方式"
+  },
+  "actions": {
+    "bookCall": "预约通话",
+    "viewGitHub": "GitHub",
+    "portfolio": "作品集",
+    "liveRelease": "立即体验",
+    "sourceCode": "查看源码",
+    "sneakPeek": "预览抢先看",
+    "inProgress": "开发中",
+    "inReview": "审核中",
+    "comingSoon": "即将推出",
+    "live": "已上线",
+    "language": "语言",
+    "selectLanguage": "选择语言",
+    "privacyPolicy": "隐私政策"
+  },
+  "effectiveDate": "生效日期"
+}

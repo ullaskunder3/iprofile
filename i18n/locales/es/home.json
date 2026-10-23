@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "featuredTag": "Destacado por Google",
+    "featuredLink": "Pin-Tube · Chrome Web Store →",
+    "titleLine1": "Software simple,",
+    "titleLine2": "creado con",
+    "titleLine3": "criterio.",
+    "badge": "Portafolio 2026",
+    "description": "Una colección seleccionada de herramientas ligeras y enfocadas — creadas para simplificar los flujos de trabajo y lanzar ideas más rápido.",
+    "exploreBtn": "Explorar proyectos",
+    "githubBtn": "Ver en GitHub"
+  },
+  "stats": {
+    "installsLabel": "Instalaciones totales",
+    "installsSub": "Histórico · Chrome Web Store",
+    "activeLabel": "Usuarios activos",
+    "activeSub": "Últimos 30 días · +383 % intermensual",
+    "newLabel": "Nuevas instalaciones",
+    "newSub": "Últimos 30 días · +29 % vs. periodo anterior"
+  },
+  "works": {
+    "heading": "Trabajos seleccionados",
+    "counter": "01 / 04",
+    "viewProject": "Ver proyecto →",
+    "items": {
+      "mypropad": {
+        "desc": "El trackpad que ya tienes. Controla tu ordenador sin esfuerzo desde el navegador de tu móvil, sin instalar ninguna app."
+      },
+      "kanade": {
+        "desc": "Un sintetizador y asistente de dueto musical con IA diseñado para garantizar que no haya notas equivocadas."
+      },
+      "pin-tube": {
+        "desc": "Una extensión de Chrome con sensación nativa que añade un icono de chincheta directamente en el reproductor de YouTube y erradica las distracciones del doom-scrolling."
+      },
+      "phys-daily": {
+        "desc": "Desafíos de física gamificados — problemas en tiempo real y alto rendimiento académico."
+      }
+    }
+  },
+  "journal": {
+    "heading": "Diario",
+    "viewAll": "Todas las entradas →",
+    "items": {
+      "0": {
+        "date": "23 de abril de 2026",
+        "title": "Publicar PhysDaily: la hoja de ruta de un ingeniero en solitario →"
+      },
+      "1": {
+        "date": "1 de junio de 2026",
+        "title": "Construir Pin-Tube: cómo creé una extensión de Chrome para fijar videos de YouTube y dejar el doom-scrolling →"
+      }
+    }
+  },
+  "projects": {
+    "sectionTag": "Código abierto",
+    "sectionTitle": "Nuestras herramientas",
+    "sectionDesc": "Cada proyecto está creado para resolver un problema real — pequeño, enfocado y de código abierto.",
+    "roles": {
+      "Creator / Lead Developer": "Creador / Desarrollador principal",
+      "Creator / Developer": "Creador / Desarrollador",
+      "Lead Developer": "Desarrollador principal",
+      "Fullstack Developer": "Desarrollador full stack"
+    },
+    "items": {
+      "kiroku": {
+        "tagline": "Biblioteca viva minimalista y espacio de trabajo sin distracciones",
+        "desc": "Una biblioteca viva minimalista y de alta velocidad para escribir, organizar y capturar ideas. Sin desorden. Renderizado instantáneo de Markdown, matemáticas KaTeX y persistencia en el edge sin costuras.",
+        "details": "Kiroku es una biblioteca viva minimalista y en tiempo real, diseñada para equipos técnicos, autores de documentación y bases de conocimiento personales. Disponible gratis en app.kiroku.xyz — sin necesidad de cuenta. Ofrece sincronización en el edge submilisegundo, física dinámica del cursor, matemáticas KaTeX, diagramas Mermaid y una jerarquía de conocimiento estructurada de 4 niveles. Destacada en Product Hunt."
+      },
+      "mypropad": {
+        "tagline": "Convierte tu teléfono en un trackpad de alta precisión",
+        "desc": "El trackpad que ya tienes. Controla tu ordenador sin esfuerzo desde el navegador de tu móvil, sin instalar ninguna app.",
+        "details": "MyProPad convierte tu smartphone en un trackpad virtual de alta precisión para tu escritorio, sin instalar ninguna app móvil. Construido con un servidor Go que controla el subsistema uinput del kernel de Linux, un motor de movimiento WebSocket a 120 Hz, emparejamiento instantáneo por código QR y gestos multitáctiles nativos."
+      },
+      "kanade": {
+        "tagline": "Sintetizador sin frustraciones y compositor con IA",
+        "desc": "Un sintetizador y asistente de dueto musical con IA diseñado para garantizar que no haya notas equivocadas.",
+        "details": "Kanade es un sintetizador de tonos y compositor con IA altamente especializado. Diseñado bajo la filosofía de que «no hay notas equivocadas», mapea tu teclado estrictamente a escalas musicales seleccionadas como Hirajōshi, de modo que cada pulsación suena bella. También incluye un compositor con IA de Cadenas de Markov bilingüe para duetos en tiempo real, síntesis pura a 432 Hz y exportaciones WAV de alta velocidad, todo funcionando sin costuras en el navegador."
+      },
+      "pin-tube": {
+        "tagline": "El fijador inteligente de YouTube",
+        "desc": "Una extensión de Chrome con sensación nativa que añade un icono de chincheta directamente en el reproductor de YouTube y erradica las distracciones del doom-scrolling.",
+        "details": "Pin-Tube es una extensión de Chrome inteligente diseñada para detener el doom-scrolling y llevar el registro de tus videos. Inyecta un botón de chincheta en el reproductor, oculta los Shorts y las etiquetas de recomendación, y recuerda exactamente dónde lo dejaste. Destacada por Google en la Chrome Web Store."
+      },
+      "darvin-ide": {
+        "tagline": "IDE moderno de C++/Qt plug-and-play",
+        "desc": "Un IDE de escritorio amigable para principiantes que te permite escribir y ejecutar programas de C, C++ y SDL3 al instante — sin configuración de compilador.",
+        "details": "Darvin está diseñado para devolver a los estudiantes la experiencia de «simplemente funciona». Elimina la fricción de configurar rutas de inclusión, enlace de bibliotecas y variables de entorno, permitiendo a los estudiantes concentrarse en programar desde el primer minuto."
+      },
+      "swidomark": {
+        "tagline": "Editor de Markdown minimalista con SvelteKit",
+        "desc": "Un editor de Markdown en vivo, ligero, construido con SvelteKit y Tauri — con vista previa instantánea, soporte de portapapeles y persistencia en almacenamiento local.",
+        "details": "SwidoMark combina la velocidad reactiva de SvelteKit con el ligero shell nativo de Tauri. El resultado es un editor de Markdown que se abre al instante, previsualiza en tiempo real y usa una fracción de la memoria que consumiría una app de Electron. Pensado para desarrolladores y escritores que valoran el foco por encima de las funciones."
+      },
+      "turai-blog": {
+        "tagline": "Aplicación local para escribir blogs",
+        "desc": "Una aplicación ligera y local para escribir blogs, construida con Tauri y React — que sustituye el antiguo flujo de terminal y VS Code por un editor intuitivo e interactivo.",
+        "details": "Turai Blog reemplaza la fricción de crear entradas de blog desde la terminal con un editor limpio y específico para la tarea. Gestiona entradas, previsualiza contenido y añade imágenes de portada — todo en un entorno local y rápido impulsado por Tauri y React."
+      },
+      "phys-daily": {
+        "tagline": "El torneo de física",
+        "desc": "Desafíos de física gamificados — problemas en tiempo real y alto rendimiento académico.",
+        "details": "PhysDaily es una aplicación de desafíos de física diseñada para agudizar tu mente."
+      }
+    }
+  }
+}

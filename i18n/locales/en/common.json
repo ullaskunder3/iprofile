@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Home",
+    "hero": "Hero",
+    "projects": "Projects",
+    "journal": "Journal",
+    "tools": "Tools"
+  },
+  "footer": {
+    "tagline": "Shipping small, useful software.",
+    "rights": "All rights reserved.",
+    "connect": "Connect"
+  },
+  "actions": {
+    "bookCall": "Book a Call",
+    "viewGitHub": "GitHub",
+    "portfolio": "Portfolio",
+    "liveRelease": "Live Release",
+    "sourceCode": "Source Code",
+    "sneakPeek": "Sneak Peek",
+    "inProgress": "In Progress",
+    "inReview": "In Review",
+    "comingSoon": "Coming Soon",
+    "live": "Live",
+    "language": "Language",
+    "selectLanguage": "Select Language",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "effectiveDate": "Effective Date"
+}

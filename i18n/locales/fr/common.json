@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "hero": "Accueil",
+    "projects": "Projets",
+    "journal": "Journal",
+    "tools": "Outils"
+  },
+  "footer": {
+    "tagline": "Nous livrons de petits logiciels utiles.",
+    "rights": "Tous droits réservés.",
+    "connect": "Nous rejoindre"
+  },
+  "actions": {
+    "bookCall": "Prendre rendez-vous",
+    "viewGitHub": "GitHub",
+    "portfolio": "Portfolio",
+    "liveRelease": "Version live",
+    "sourceCode": "Code source",
+    "sneakPeek": "Aperçu exclusif",
+    "inProgress": "En cours",
+    "inReview": "En révision",
+    "comingSoon": "Bientôt disponible",
+    "live": "En ligne",
+    "language": "Langue",
+    "selectLanguage": "Choisir la langue",
+    "privacyPolicy": "Politique de confidentialité"
+  },
+  "effectiveDate": "Date d'entrée en vigueur"
+}

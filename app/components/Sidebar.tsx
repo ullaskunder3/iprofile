@@ -19,6 +19,8 @@ import {
   BookOpen,
 } from "lucide-react";
 import siteData from "../data/site.json";
+import { useI18n } from "@/i18n/context";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 const GithubIcon = ({ size = 16 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" className="shrink-0">
@@ -26,36 +28,111 @@ const GithubIcon = ({ size = 16 }: { size?: number }) => (
   </svg>
 );
 
-const homeSections = [
-  { label: "Hero", id: "hero", icon: Sparkles },
-  { label: "Projects", id: "projects", icon: FolderKanban },
-  { label: "Journal", id: "journal", icon: PenLine },
-];
+// Defined outside Sidebar to avoid re-creating the component on every render
+const SidebarLogo = ({ size = 26 }: { size?: number }) => (
+  <Image
+    src="/favicon.svg"
+    alt="xforbes"
+    width={size}
+    height={size}
+    className="rounded-lg shrink-0"
+    priority
+  />
+);
 
-const navItems = [
-  { label: "Home", href: "/", icon: Home },
-  { label: "Kiroku", href: "/kiroku", icon: BookOpen },
-  { label: "MyProPad", href: "/mypropad", icon: MousePointer },
-  { label: "Kanade", href: "/kanade", icon: Sparkles },
-  { label: "Pin-Tube", href: "/pin-tube", icon: Pin },
-  { label: "PhysDaily", href: "/phys-daily", icon: Zap },
-];
+interface HomeSectionItem {
+  label: string;
+  id: string;
+  icon: React.ElementType;
+}
 
-const socialItems = [
-  { label: "GitHub", href: siteData.githubUrl, icon: GithubIcon },
-  { label: "Book a Call", href: "https://cal.com/ullaskunder", icon: Calendar },
-];
+interface HomeSectionNavProps {
+  expanded: boolean;
+  isHomePage: boolean;
+  sections: HomeSectionItem[];
+  activeSection: string;
+  onScrollToSection: (id: string) => void;
+}
+
+const HomeSectionNav = ({
+  expanded,
+  isHomePage,
+  sections,
+  activeSection,
+  onScrollToSection,
+}: HomeSectionNavProps) => {
+  if (!isHomePage) return null;
+
+  return (
+    <div className={expanded ? "pl-4 mt-0.5 mb-1" : "mt-0.5 mb-1"}>
+      {sections.map((section) => {
+        const Icon = section.icon;
+        const isSectionActive = activeSection === section.id;
+        return (
+          <button
+            key={section.id}
+            onClick={() => onScrollToSection(section.id)}
+            title={!expanded ? section.label : undefined}
+            className={`w-full flex items-center gap-2.5 rounded-lg transition-all duration-200 text-left ${
+              expanded ? "px-2.5 py-[6px]" : "px-0 py-[6px] justify-center"
+            } ${
+              isSectionActive
+                ? "text-black bg-black/10 font-semibold"
+                : "text-[#6b7280] hover:text-black hover:bg-black/5"
+            }`}
+          >
+            <Icon
+              size={13}
+              strokeWidth={isSectionActive ? 2.2 : 1.6}
+              className="shrink-0"
+            />
+            {expanded && (
+              <span
+                className={`text-[0.7rem] whitespace-nowrap ${
+                  isSectionActive ? "font-semibold text-black" : "font-medium"
+                }`}
+              >
+                {section.label}
+              </span>
+            )}
+          </button>
+        );
+      })}
+    </div>
+  );
+};
 
 const SIDEBAR_COLLAPSED_WIDTH = 64;
 const SIDEBAR_EXPANDED_WIDTH = 230;
 
 export default function Sidebar() {
+  const { t } = useI18n();
   const [isExpanded, setIsExpanded] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const [activeSection, setActiveSection] = useState<string>("");
   const pathname = usePathname();
   const isHomePage = pathname === "/";
+
+  const localizedHomeSections = [
+    { label: t("common.nav.hero"), id: "hero", icon: Sparkles },
+    { label: t("common.nav.projects"), id: "projects", icon: FolderKanban },
+    { label: t("common.nav.journal"), id: "journal", icon: PenLine },
+  ];
+
+  const localizedNavItems = [
+    { label: t("common.nav.home"), href: "/", icon: Home },
+    { label: "Kiroku", href: "/kiroku", icon: BookOpen },
+    { label: "MyProPad", href: "/mypropad", icon: MousePointer },
+    { label: "Kanade", href: "/kanade", icon: Sparkles },
+    { label: "Pin-Tube", href: "/pin-tube", icon: Pin },
+    { label: "PhysDaily", href: "/phys-daily", icon: Zap },
+  ];
+
+  const localizedSocialItems = [
+    { label: t("common.actions.viewGitHub"), href: siteData.githubUrl, icon: GithubIcon },
+    { label: t("common.actions.bookCall"), href: "https://cal.com/ullaskunder", icon: Calendar },
+  ];
 
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
@@ -65,9 +142,11 @@ export default function Sidebar() {
   }, []);
 
   // Close mobile sidebar on route change
-  useEffect(() => {
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
     setIsMobileOpen(false);
-  }, [pathname]);
+  }
 
   // Prevent body scroll when mobile sidebar is open
   useEffect(() => {
@@ -83,12 +162,9 @@ export default function Sidebar() {
 
   // Scrollspy for home page sections
   useEffect(() => {
-    if (!isHomePage) {
-      setActiveSection("");
-      return;
-    }
+    if (!isHomePage) return;
 
-    const sectionIds = homeSections.map((s) => s.id);
+    const sectionIds = ["hero", "projects", "journal"];
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -113,6 +189,8 @@ export default function Sidebar() {
     };
   }, [isHomePage]);
 
+  const currentActiveSection = isHomePage ? activeSection : "";
+
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
     return pathname.startsWith(href);
@@ -129,59 +207,6 @@ export default function Sidebar() {
   const sidebarWidth = isExpanded
     ? SIDEBAR_EXPANDED_WIDTH
     : SIDEBAR_COLLAPSED_WIDTH;
-
-  const SidebarLogo = ({ size = 26 }: { size?: number }) => (
-    <Image
-      src="/favicon.svg"
-      alt="xforbes"
-      width={size}
-      height={size}
-      className="rounded-lg shrink-0"
-      priority
-    />
-  );
-
-  const HomeSectionNav = ({ expanded }: { expanded: boolean }) => {
-    if (!isHomePage) return null;
-
-    return (
-      <div className={expanded ? "pl-4 mt-0.5 mb-1" : "mt-0.5 mb-1"}>
-        {homeSections.map((section) => {
-          const Icon = section.icon;
-          const isSectionActive = activeSection === section.id;
-          return (
-            <button
-              key={section.id}
-              onClick={() => scrollToSection(section.id)}
-              title={!expanded ? section.label : undefined}
-              className={`w-full flex items-center gap-2.5 rounded-lg transition-all duration-200 text-left ${
-                expanded ? "px-2.5 py-[6px]" : "px-0 py-[6px] justify-center"
-              } ${
-                isSectionActive
-                  ? "text-black bg-black/10 font-semibold"
-                  : "text-[#6b7280] hover:text-black hover:bg-black/5"
-              }`}
-            >
-              <Icon
-                size={13}
-                strokeWidth={isSectionActive ? 2.2 : 1.6}
-                className="shrink-0"
-              />
-              {expanded && (
-                <span
-                  className={`text-[0.7rem] whitespace-nowrap ${
-                    isSectionActive ? "font-semibold text-black" : "font-medium"
-                  }`}
-                >
-                  {section.label}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-    );
-  };
 
   // ── Mobile: FAB + Slide-over ──
   if (isMobile) {
@@ -250,7 +275,7 @@ export default function Sidebar() {
 
               <nav className="flex-1 px-3 py-2 overflow-y-auto no-scrollbar">
                 <ul className="space-y-0.5">
-                  {navItems.map((item) => {
+                  {localizedNavItems.map((item) => {
                     const Icon = item.icon;
                     const active = isActive(item.href);
                     return (
@@ -268,7 +293,13 @@ export default function Sidebar() {
                         </Link>
 
                         {item.href === "/" && isHomePage && (
-                          <HomeSectionNav expanded={true} />
+                          <HomeSectionNav
+                            expanded={true}
+                            isHomePage={isHomePage}
+                            sections={localizedHomeSections}
+                            activeSection={currentActiveSection}
+                            onScrollToSection={scrollToSection}
+                          />
                         )}
                       </li>
                     );
@@ -278,12 +309,22 @@ export default function Sidebar() {
 
               <div className="mx-5 border-t border-black/10" />
 
+              {/* Language selection in mobile drawer */}
+              <div className="px-5 py-3 flex items-center justify-between">
+                <span className="text-[0.6rem] uppercase tracking-[2px] font-bold text-[#9aa2af] select-none font-mono">
+                  {t("common.actions.language")}
+                </span>
+                <LanguageSwitcher variant="compact" />
+              </div>
+
+              <div className="mx-5 border-t border-black/10" />
+
               <div className="px-3 py-4">
                 <span className="block px-3 mb-2 text-[0.6rem] uppercase tracking-[2px] font-bold text-[#9aa2af] select-none font-mono">
-                  Connect
+                  {t("common.footer.connect")}
                 </span>
                 <ul className="space-y-0.5">
-                  {socialItems.map((item) => {
+                  {localizedSocialItems.map((item) => {
                     const Icon = item.icon;
                     return (
                       <li key={item.href}>
@@ -349,7 +390,7 @@ export default function Sidebar() {
       {/* Nav Items */}
       <nav className="flex-1 px-[10px] py-2 overflow-y-auto overflow-x-hidden no-scrollbar">
         <ul className="space-y-0.5">
-          {navItems.map((item) => {
+          {localizedNavItems.map((item) => {
             const Icon = item.icon;
             const active = isActive(item.href);
             return (
@@ -401,7 +442,13 @@ export default function Sidebar() {
                 </Link>
 
                 {item.href === "/" && isHomePage && (
-                  <HomeSectionNav expanded={isExpanded} />
+                  <HomeSectionNav
+                    expanded={isExpanded}
+                    isHomePage={isHomePage}
+                    sections={localizedHomeSections}
+                    activeSection={currentActiveSection}
+                    onScrollToSection={scrollToSection}
+                  />
                 )}
               </li>
             );
@@ -420,12 +467,12 @@ export default function Sidebar() {
               transition={{ duration: 0.12 }}
               className="block px-3 mb-1 text-[0.55rem] uppercase tracking-[2px] font-bold text-[#9aa2af] select-none font-mono"
             >
-              Connect
+              {t("common.footer.connect")}
             </motion.span>
           )}
         </AnimatePresence>
 
-        {socialItems.map((item) => {
+        {localizedSocialItems.map((item) => {
           const Icon = item.icon;
           return (
             <a

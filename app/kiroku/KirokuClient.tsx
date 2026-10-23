@@ -16,8 +16,23 @@ import {
   Mic,
   Server,
 } from "lucide-react";
+import { useI18n } from "@/i18n/context";
+
+const WAVEFORM_HEIGHTS = [
+  12, 24, 16, 28, 14, 22, 10, 26, 18, 12, 25, 20, 15, 27, 19, 11, 23, 17, 26, 14,
+];
 
 export default function KirokuClient() {
+  const { t: contextT } = useI18n();
+
+  const t = (path: string, params?: Record<string, string | number>) => {
+    const fullPath =
+      path.startsWith("kiroku.") || path.startsWith("common.")
+        ? path
+        : `kiroku.${path}`;
+    return contextT(fullPath, params);
+  };
+
   // Video State
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [isMuted, setIsMuted] = useState<boolean>(true);
@@ -40,6 +55,109 @@ export default function KirokuClient() {
     setIsMuted(!isMuted);
   };
 
+  const featurePills = [
+    t("hero.features.typewriter"),
+    t("hero.features.katex"),
+    t("hero.features.edgeSync"),
+    t("hero.features.oneClickExport"),
+  ];
+
+  const trustItems = [
+    t("features.trustItem1"),
+    t("features.trustItem2"),
+    t("features.trustItem3"),
+    t("features.trustItem4"),
+  ];
+
+  const tiers = [
+    {
+      level: t("hierarchy.level1.level"),
+      title: t("hierarchy.level1.title"),
+      desc: t("hierarchy.level1.desc"),
+    },
+    {
+      level: t("hierarchy.level2.level"),
+      title: t("hierarchy.level2.title"),
+      desc: t("hierarchy.level2.desc"),
+    },
+    {
+      level: t("hierarchy.level3.level"),
+      title: t("hierarchy.level3.title"),
+      desc: t("hierarchy.level3.desc"),
+    },
+    {
+      level: t("hierarchy.level4.level"),
+      title: t("hierarchy.level4.title"),
+      desc: t("hierarchy.level4.desc"),
+      active: true,
+    },
+  ];
+
+  const breadcrumbs = [
+    t("hierarchy.level1.title"),
+    t("hierarchy.level2.title"),
+    t("hierarchy.level3.title"),
+    t("hierarchy.level4.title"),
+  ];
+
+  const nodes = [
+    {
+      label: t("roadmap.node1.label"),
+      title: t("roadmap.node1.title"),
+      sub: t("roadmap.node1.sub"),
+    },
+    {
+      label: t("roadmap.node2.label"),
+      title: t("roadmap.node2.title"),
+      sub: t("roadmap.node2.sub"),
+      active: true,
+    },
+    {
+      label: t("roadmap.node3.label"),
+      title: t("roadmap.node3.title"),
+      sub: t("roadmap.node3.sub"),
+    },
+  ];
+
+  const infraItems = [
+    {
+      num: t("roadmap.infraItem1.num"),
+      title: t("roadmap.infraItem1.title"),
+      desc: t("roadmap.infraItem1.desc"),
+    },
+    {
+      num: t("roadmap.infraItem2.num"),
+      title: t("roadmap.infraItem2.title"),
+      desc: t("roadmap.infraItem2.desc"),
+      featured: true,
+    },
+    {
+      num: t("roadmap.infraItem3.num"),
+      title: t("roadmap.infraItem3.title"),
+      desc: t("roadmap.infraItem3.desc"),
+    },
+  ];
+
+  const tier1Items = [
+    t("pricing.tier1.item1"),
+    t("pricing.tier1.item2"),
+    t("pricing.tier1.item3"),
+    t("pricing.tier1.item4"),
+    t("pricing.tier1.item5"),
+    t("pricing.tier1.item6"),
+    t("pricing.tier1.item7"),
+  ];
+
+  const tier2Items = [
+    t("pricing.tier2.item1"),
+    t("pricing.tier2.item2"),
+    t("pricing.tier2.item3"),
+    t("pricing.tier2.item4"),
+    t("pricing.tier2.item5"),
+    t("pricing.tier2.item6"),
+    t("pricing.tier2.item7"),
+  ];
+
   return (
     <main className="pt-24 pb-16">
       {/* --- HERO SECTION --- */}
@@ -47,22 +165,20 @@ export default function KirokuClient() {
         {/* Live Badge */}
         <div className="border-2 border-black px-4 py-1 text-sm font-bold uppercase tracking-widest bg-black text-white flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          Live — Free to Use
+          {t("hero.liveBadge")}
         </div>
 
         {/* Title */}
         <h1 className="text-5xl md:text-7xl font-serif font-black leading-tight uppercase tracking-tighter">
-          Kiroku.
+          {t("hero.title")}
           <br />
           <span className="italic font-normal text-3xl md:text-5xl block mt-2 text-gray-700">
-            Where speed meets serenity for your writing.
+            {t("hero.subtitle")}
           </span>
         </h1>
 
         <p className="text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-medium text-gray-800">
-          A minimalist, high-speed living library for writing, organization, and
-          ideas. No clutter. No redundant popups. Instant markdown rendering and
-          seamless edge persistence.
+          {t("hero.description")}
         </p>
 
         {/* Product Hunt Badge */}
@@ -87,7 +203,7 @@ export default function KirokuClient() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border-2 border-black px-8 py-4 text-base font-bold uppercase tracking-wider bg-black text-white hover:bg-gray-800 transition-colors duration-200 min-w-[220px]"
           >
-            <span>Start Writing Free</span>
+            <span>{t("hero.ctaPrimary")}</span>
             <ArrowRight className="w-4 h-4" />
           </a>
           <a
@@ -96,25 +212,23 @@ export default function KirokuClient() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border-2 border-black px-8 py-4 text-base font-bold uppercase tracking-wider bg-white text-black hover:bg-gray-100 transition-colors duration-200 min-w-[220px]"
           >
-            <span>Learn More</span>
+            <span>{t("hero.ctaSecondary")}</span>
             <ArrowRight className="w-4 h-4" />
           </a>
         </div>
 
         <p className="text-xs text-gray-500 font-mono">
-          Free Sandbox · No credit card or account needed
+          {t("hero.sandboxNote")}
         </p>
 
         {/* Feature Pills */}
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-mono text-gray-600">
-          {["Typewriter Focus", "KaTeX Math", "Edge Sync", "1-Click Export"].map(
-            (f) => (
-              <span key={f} className="flex items-center gap-1.5">
-                <Check className="w-3.5 h-3.5 text-emerald-600" />
-                {f}
-              </span>
-            )
-          )}
+          {featurePills.map((f) => (
+            <span key={f} className="flex items-center gap-1.5">
+              <Check className="w-3.5 h-3.5 text-emerald-600" />
+              {f}
+            </span>
+          ))}
         </div>
       </section>
 
@@ -128,12 +242,12 @@ export default function KirokuClient() {
               <span className="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
               <span className="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
               <span className="ml-2 font-sans text-gray-300 font-medium">
-                Kiroku Canvas Preview
+                {t("videoDemo.canvasTitle")}
               </span>
             </div>
             <div className="flex items-center gap-2 text-emerald-400">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Live Preview</span>
+              <span>{t("videoDemo.livePreview")}</span>
             </div>
           </div>
 
@@ -182,7 +296,7 @@ export default function KirokuClient() {
                   rel="noopener noreferrer"
                   className="text-xs font-mono bg-white text-black px-4 py-2 border border-black font-bold uppercase hover:bg-gray-200 transition-colors flex items-center gap-1.5"
                 >
-                  <span>Open App</span>
+                  <span>{t("videoDemo.openApp")}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -195,48 +309,42 @@ export default function KirokuClient() {
       <section className="max-w-5xl mx-auto px-6 py-12 border-t-2 border-black">
         <div className="text-center mb-10">
           <span className="font-mono text-xs uppercase tracking-widest text-gray-500 font-semibold">
-            Distraction-Free Engineering
+            {t("features.tag")}
           </span>
           <h2 className="text-3xl md:text-4xl font-serif font-black uppercase tracking-tight mt-2">
-            Crafted for Uninterrupted Thought
+            {t("features.heading")}
           </h2>
           <p className="text-sm text-gray-600 mt-2 max-w-xl mx-auto">
-            Every interaction is calibrated for high-speed responsiveness and
-            quiet elegance.
+            {t("features.subtext")}
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {[
-            {
-              icon: <Feather className="w-5 h-5" />,
-              title: "Fluid Typography Rhythm",
-              desc: "Carefully tuned line-height, optical tracking, and responsive layout for effortless reading and natural writing flow.",
-              tags: "Optical tracking · Adaptive margins · Serene contrast",
-            },
-            {
-              icon: <Zap className="w-5 h-5" />,
-              title: "Effortless, Fast Writing",
-              desc: "Instant markdown preview, interactive math and live code blocks with zero lag and instant keystroke response.",
-              tags: "Sub-millisecond latency · KaTeX formulas · Live syntax",
-            },
-          ].map((f) => (
-            <div
-              key={f.title}
-              className="p-6 border-2 border-black bg-white hover:bg-gray-50 transition-colors"
-            >
-              <div className="w-10 h-10 border-2 border-black flex items-center justify-center mb-4">
-                {f.icon}
-              </div>
-              <h3 className="text-lg font-serif font-bold mb-2">{f.title}</h3>
-              <p className="text-sm text-gray-600 leading-relaxed mb-4">
-                {f.desc}
-              </p>
-              <div className="font-mono text-[11px] text-emerald-700 border-t border-gray-200 pt-3">
-                ✓ {f.tags}
-              </div>
+          <div className="p-6 border-2 border-black bg-white hover:bg-gray-50 transition-colors">
+            <div className="w-10 h-10 border-2 border-black flex items-center justify-center mb-4">
+              <Feather className="w-5 h-5" />
             </div>
-          ))}
+            <h3 className="text-lg font-serif font-bold mb-2">{t("features.card1Title")}</h3>
+            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+              {t("features.card1Desc")}
+            </p>
+            <div className="font-mono text-[11px] text-emerald-700 border-t border-gray-200 pt-3">
+              ✓ {t("features.card1Tags")}
+            </div>
+          </div>
+
+          <div className="p-6 border-2 border-black bg-white hover:bg-gray-50 transition-colors">
+            <div className="w-10 h-10 border-2 border-black flex items-center justify-center mb-4">
+              <Zap className="w-5 h-5" />
+            </div>
+            <h3 className="text-lg font-serif font-bold mb-2">{t("features.card2Title")}</h3>
+            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+              {t("features.card2Desc")}
+            </p>
+            <div className="font-mono text-[11px] text-emerald-700 border-t border-gray-200 pt-3">
+              ✓ {t("features.card2Tags")}
+            </div>
+          </div>
 
           {/* Trust Card - Full Width */}
           <div className="md:col-span-2 p-6 border-2 border-black bg-white hover:bg-gray-50 transition-colors">
@@ -246,24 +354,17 @@ export default function KirokuClient() {
                   <Shield className="w-5 h-5" />
                 </div>
                 <div className="font-mono text-[11px] uppercase tracking-wider text-emerald-700 font-semibold mb-1">
-                  Trust + Control
+                  {t("features.trustTag")}
                 </div>
                 <h3 className="text-xl font-serif font-bold mb-2">
-                  Your notes. Your choice. Always.
+                  {t("features.trustTitle")}
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  Start writing locally. When you're ready to back up to the
-                  cloud, flip a switch. Change your mind? Your local draft stays
-                  safe. Never lose work, never feel locked in.
+                  {t("features.trustDesc")}
                 </p>
               </div>
               <div className="bg-gray-50 border-2 border-black p-5 lg:w-80 shrink-0 space-y-2.5 font-mono text-xs">
-                {[
-                  "Write offline, sync anytime",
-                  "Keep a local copy even after syncing",
-                  "Unsync without losing a word",
-                  "Resume syncing whenever you want",
-                ].map((item) => (
+                {trustItems.map((item) => (
                   <div key={item} className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
                     <span>{item}</span>
@@ -280,41 +381,18 @@ export default function KirokuClient() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 border-2 border-black px-3 py-1 font-mono text-xs font-semibold mb-3 uppercase tracking-widest">
             <Layers className="w-3.5 h-3.5" />
-            <span>Clean Hierarchy</span>
+            <span>{t("hierarchy.tag")}</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-serif font-black uppercase tracking-tight">
-            Structured 4-Tier Knowledge Tree
+            {t("hierarchy.heading")}
           </h2>
           <p className="text-sm text-gray-600 mt-2 max-w-xl mx-auto">
-            Simple, intuitive organization for your notes, guides, books, and
-            personal knowledge base.
+            {t("hierarchy.subtext")}
           </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {[
-            {
-              level: "Level 01 · Root",
-              title: "Library",
-              desc: "Company or personal root workspace. Houses your complete ecosystem of books.",
-            },
-            {
-              level: "Level 02 · Module",
-              title: "Book",
-              desc: "Dedicated subject or project module with custom title and brand accent color.",
-            },
-            {
-              level: "Level 03 · Group",
-              title: "Chapter",
-              desc: "Logical folder grouping to organize documents into coherent topics.",
-            },
-            {
-              level: "Level 04 · Document",
-              title: "Page",
-              desc: "Distraction-free canvas with markdown, math formulas, live code, and media.",
-              active: true,
-            },
-          ].map((tier) => (
+          {tiers.map((tier) => (
             <div
               key={tier.title}
               className={`p-5 border-2 ${tier.active ? "border-black bg-black text-white" : "border-black bg-white hover:bg-gray-50"} transition-colors`}
@@ -339,9 +417,9 @@ export default function KirokuClient() {
         </div>
 
         <div className="mt-4 p-4 border-2 border-black flex flex-col md:flex-row items-center justify-between gap-3 font-mono text-xs text-gray-600">
-          <span className="font-semibold text-black">Path Hierarchy:</span>
+          <span className="font-semibold text-black">{t("hierarchy.pathHierarchy")}</span>
           <div className="flex flex-wrap items-center gap-2">
-            {["Library", "Book", "Chapter", "Page"].map((item, i, arr) => (
+            {breadcrumbs.map((item, i, arr) => (
               <React.Fragment key={item}>
                 <span className="border border-black px-2.5 py-1 font-medium text-black text-[11px]">
                   {item}
@@ -352,7 +430,7 @@ export default function KirokuClient() {
               </React.Fragment>
             ))}
           </div>
-          <span className="text-gray-500">Bi-directional Breadcrumbs</span>
+          <span className="text-gray-500">{t("hierarchy.breadcrumbs")}</span>
         </div>
       </section>
 
@@ -361,14 +439,13 @@ export default function KirokuClient() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 border-2 border-black px-3 py-1 font-mono text-xs font-semibold mb-3 uppercase tracking-widest">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            <span>In Active Development · Future Horizons</span>
+            <span>{t("roadmap.tag")}</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-serif font-black uppercase tracking-tight">
-            Big Architecture. Zero Bloat.
+            {t("roadmap.heading")}
           </h2>
           <p className="text-sm text-gray-600 mt-2 max-w-xl mx-auto">
-            Engineered on lean foundations. Powered by early subscriber backing
-            to scale dedicated AWS edge infrastructure and visual tools.
+            {t("roadmap.subtext")}
           </p>
         </div>
 
@@ -382,43 +459,26 @@ export default function KirokuClient() {
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-base">
-                    Mind Canvas
+                    {t("roadmap.mindCanvasTitle")}
                   </h3>
                   <p className="text-[11px] text-gray-500 font-mono">
-                    Bi-directional Node Graph & Visual Mapping
+                    {t("roadmap.mindCanvasSub")}
                   </p>
                 </div>
               </div>
               <span className="text-[10px] font-mono px-2.5 py-0.5 border border-black font-semibold uppercase">
-                In Development
+                {t("roadmap.mindCanvasStatus")}
               </span>
             </div>
             <div className="grid grid-cols-3 gap-3">
-              {[
-                {
-                  label: "NODE 01",
-                  title: "Core Thought",
-                  sub: "Raw markdown capture",
-                },
-                {
-                  label: "NODE 02",
-                  title: "LaTeX & Proofs",
-                  sub: "Interactive equations",
-                  active: true,
-                },
-                {
-                  label: "NODE 03",
-                  title: "Vault Release",
-                  sub: "Multi-device sync",
-                },
-              ].map((node) => (
+              {nodes.map((node) => (
                 <div
                   key={node.label}
                   className={`p-3 border-2 ${node.active ? "border-black bg-black text-white" : "border-gray-300"}`}
                 >
                   {node.active && (
                     <div className="text-[8px] font-mono font-bold text-emerald-400 mb-0.5">
-                      ACTIVE
+                      {t("roadmap.activeBadge")}
                     </div>
                   )}
                   <div
@@ -441,10 +501,10 @@ export default function KirokuClient() {
             </div>
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] font-mono text-gray-500 pt-3 border-t border-gray-200">
               <span>
-                Connects notes, formulas & diagrams into infinite visual boards
+                {t("roadmap.mindCanvasFooter")}
               </span>
               <span className="text-emerald-700 font-semibold">
-                Zero Surcharge for Backers
+                {t("roadmap.mindCanvasBacker")}
               </span>
             </div>
           </div>
@@ -458,29 +518,29 @@ export default function KirokuClient() {
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-base">
-                    Rich Media Hub
+                    {t("roadmap.richMediaTitle")}
                   </h3>
                   <p className="text-[11px] text-gray-500 font-mono">
-                    Audio & Voice Memos
+                    {t("roadmap.richMediaSub")}
                   </p>
                 </div>
               </div>
               <span className="text-[10px] font-mono px-2.5 py-0.5 border border-black font-semibold uppercase">
-                Upcoming
+                {t("roadmap.richMediaStatus")}
               </span>
             </div>
             <div className="p-4 border border-gray-200 space-y-3">
               <div className="flex items-center justify-between text-[11px] font-mono">
-                <span className="font-semibold">Voice Memo Stream</span>
-                <span className="text-gray-500">02:14 / 04:30</span>
+                <span className="font-semibold">{t("roadmap.voiceMemoStream")}</span>
+                <span className="text-gray-500">{t("roadmap.voiceMemoTime")}</span>
               </div>
               <div className="flex items-center gap-0.5 h-8">
-                {Array.from({ length: 20 }, (_, i) => (
+                {WAVEFORM_HEIGHTS.map((h, i) => (
                   <span
                     key={i}
                     className="w-1 bg-black animate-pulse rounded-sm"
                     style={{
-                      height: `${8 + Math.random() * 20}px`,
+                      height: `${h}px`,
                       animationDelay: `${i * 0.06}s`,
                     }}
                   />
@@ -488,7 +548,7 @@ export default function KirokuClient() {
               </div>
             </div>
             <div className="text-[11px] font-mono text-gray-500 pt-3 border-t border-gray-200">
-              Native audio waveform players & 16:9 video embeds
+              {t("roadmap.richMediaFooter")}
             </div>
           </div>
 
@@ -501,36 +561,19 @@ export default function KirokuClient() {
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-base">
-                    Infrastructure Roadmap & Bring Your Own Keys
+                    {t("roadmap.infraTitle")}
                   </h3>
                   <p className="text-[11px] text-gray-500 font-mono">
-                    From lean local foundation to dedicated enterprise AWS scale
+                    {t("roadmap.infraSub")}
                   </p>
                 </div>
               </div>
               <span className="text-[10px] font-mono px-3 py-1 border-2 border-black font-bold uppercase shrink-0">
-                Scaling with Supporter Backing
+                {t("roadmap.infraTag")}
               </span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs">
-              {[
-                {
-                  num: "01 / Current Engine",
-                  title: "Local-First & SQLite Edge",
-                  desc: "Zero-bloat local persistence, sub-millisecond response, and complete privacy.",
-                },
-                {
-                  num: "02 / Dedicated AWS Scaling",
-                  title: "AWS S3 & Media CDN",
-                  desc: "Scaling high-speed S3 asset storage and distributed multi-region sync for subscribers.",
-                  featured: true,
-                },
-                {
-                  num: "03 / Bring Your Own Key (BYOK)",
-                  title: "Direct Private API Keys",
-                  desc: "Plug in private OpenAI, Claude, or custom S3 buckets with zero markup.",
-                },
-              ].map((item) => (
+              {infraItems.map((item) => (
                 <div
                   key={item.num}
                   className={`p-4 border-2 ${item.featured ? "border-black" : "border-gray-300"} space-y-1.5`}
@@ -551,12 +594,11 @@ export default function KirokuClient() {
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-black"></span>
                 <span>
-                  Early Lite Power subscribers unlock all future infrastructure
-                  upgrades at zero surcharge.
+                  {t("roadmap.subscriberNote")}
                 </span>
               </div>
               <div className="font-mono text-[11px] text-emerald-700 font-semibold">
-                Privacy-First · Zero Middleman Markup
+                {t("roadmap.privacyNote")}
               </div>
             </div>
           </div>
@@ -567,14 +609,13 @@ export default function KirokuClient() {
       <section className="max-w-5xl mx-auto px-6 py-12 border-t-2 border-black">
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 border-2 border-black px-3 py-1 font-mono text-xs font-semibold mb-3 uppercase tracking-widest">
-            Transparent Pricing
+            {t("pricing.tag")}
           </div>
           <h2 className="text-3xl md:text-4xl font-serif font-black uppercase tracking-tight">
-            Marketable Pricing Structure
+            {t("pricing.heading")}
           </h2>
           <p className="text-sm text-gray-600 mt-2">
-            Start writing in your serene sandbox for free, or power up with
-            infinite scale and cloud backup.
+            {t("pricing.subtext")}
           </p>
         </div>
 
@@ -584,47 +625,47 @@ export default function KirokuClient() {
             <div>
               <div className="flex items-center justify-between mb-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-gray-500 font-semibold">
-                  Tier 1
+                  {t("pricing.tier1.tier")}
                 </span>
                 <span className="border border-black px-2.5 py-0.5 font-mono text-[11px] font-medium">
-                  Free Sandbox
+                  {t("pricing.tier1.badge")}
                 </span>
               </div>
               <h3 className="text-2xl font-serif font-bold mb-1">
-                Serene Sandbox
+                {t("pricing.tier1.title")}
               </h3>
               <p className="text-xs text-gray-600 mb-6">
-                For solo thinkers, students, and casual note-takers.
+                {t("pricing.tier1.desc")}
               </p>
               <div className="mb-6 pb-6 border-b-2 border-black">
                 <div className="flex items-baseline gap-1">
-                  <span className="text-4xl font-serif font-black">$0.00</span>
+                  <span className="text-4xl font-serif font-black">{t("pricing.tier1.price")}</span>
                   <span className="text-sm text-gray-500 font-mono">
-                    / forever
+                    {t("pricing.tier1.period")}
                   </span>
                 </div>
                 <p className="text-[11px] font-mono text-emerald-700 mt-1 font-medium">
-                  ✓ No credit card or account required
+                  {t("pricing.tier1.guarantee")}
                 </p>
               </div>
               <ul className="space-y-2.5 text-xs text-gray-700 mb-8">
-                {[
-                  "Unlimited Local Notes: Write freely on your device",
-                  "Full Markdown & KaTeX Math rendering",
-                  "Instant auto-save to browser storage",
-                  "4-Tier Knowledge Hierarchy (Library → Book → Chapter → Page)",
-                  "Mermaid Diagram support",
-                  "1-Click Markdown & JSON Export",
-                  "Typewriter Focus Mode",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-2">
-                    <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>
-                      <strong>{item.split(":")[0]}</strong>
-                      {item.includes(":") ? `: ${item.split(":")[1]}` : ""}
-                    </span>
-                  </li>
-                ))}
+                {tier1Items.map((item) => {
+                  const colonMatch = item.match(/^([^:：]+)[:：]\s*(.*)$/);
+                  return (
+                    <li key={item} className="flex items-start gap-2">
+                      <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                      <span>
+                        {colonMatch ? (
+                          <>
+                            <strong>{colonMatch[1]}</strong>: {colonMatch[2]}
+                          </>
+                        ) : (
+                          item
+                        )}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
             <a
@@ -633,7 +674,7 @@ export default function KirokuClient() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 border-2 border-black px-6 py-3 text-sm font-bold uppercase tracking-wider bg-white text-black hover:bg-gray-100 transition-colors"
             >
-              Start Writing Free <ArrowRight className="w-4 h-4" />
+              {t("pricing.tier1.cta")} <ArrowRight className="w-4 h-4" />
             </a>
           </div>
 
@@ -642,40 +683,31 @@ export default function KirokuClient() {
             <div>
               <div className="flex items-center justify-between mb-4">
                 <span className="font-mono text-xs uppercase tracking-wider text-gray-400 font-semibold">
-                  Tier 2
+                  {t("pricing.tier2.tier")}
                 </span>
                 <span className="border border-emerald-500 px-2.5 py-0.5 font-mono text-[11px] font-medium text-emerald-400">
-                  Lite Power (Early Access)
+                  {t("pricing.tier2.badge")}
                 </span>
               </div>
               <h3 className="text-2xl font-serif font-bold mb-1">
-                Lite Power
+                {t("pricing.tier2.title")}
               </h3>
               <p className="text-xs text-gray-400 mb-6">
-                For power users who want cloud sync, unlimited scale & advanced
-                features.
+                {t("pricing.tier2.desc")}
               </p>
               <div className="mb-6 pb-6 border-b border-gray-700">
                 <div className="flex items-baseline gap-1">
-                  <span className="text-4xl font-serif font-black">$5</span>
+                  <span className="text-4xl font-serif font-black">{t("pricing.tier2.price")}</span>
                   <span className="text-sm text-gray-400 font-mono">
-                    / month
+                    {t("pricing.tier2.period")}
                   </span>
                 </div>
                 <p className="text-[11px] font-mono text-emerald-400 mt-1 font-medium">
-                  ✓ Early backer price — locked in forever
+                  {t("pricing.tier2.guarantee")}
                 </p>
               </div>
               <ul className="space-y-2.5 text-xs text-gray-300 mb-8">
-                {[
-                  "Everything in Serene Sandbox",
-                  "Cloud Sync & Multi-Device Access",
-                  "Unlimited Cloud Storage",
-                  "PDF Export (Watermark-Free)",
-                  "Priority support",
-                  "All future features at zero surcharge",
-                  "Mind Canvas & Rich Media Hub (when live)",
-                ].map((item) => (
+                {tier2Items.map((item) => (
                   <li key={item} className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <span>{item}</span>
@@ -689,7 +721,7 @@ export default function KirokuClient() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 border-2 border-white px-6 py-3 text-sm font-bold uppercase tracking-wider bg-white text-black hover:bg-gray-200 transition-colors"
             >
-              Get Lite Power <ArrowRight className="w-4 h-4" />
+              {t("pricing.tier2.cta")} <ArrowRight className="w-4 h-4" />
             </a>
           </div>
         </div>
@@ -700,14 +732,13 @@ export default function KirokuClient() {
         <div className="border-2 border-black p-8 md:p-12 bg-black text-white space-y-6">
           <div className="inline-flex items-center gap-2 border border-emerald-500 px-3 py-1 text-xs font-mono text-emerald-400">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>LIVE — START FOR FREE</span>
+            <span>{t("bottomCta.badge")}</span>
           </div>
           <h2 className="text-3xl md:text-5xl font-serif font-bold uppercase tracking-tight">
-            "Less noise. More clarity."
+            {t("bottomCta.heading")}
           </h2>
           <p className="text-gray-300 text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            When your tools get out of the way, your ideas come alive. No
-            account needed to start. Try Kiroku free today.
+            {t("bottomCta.description")}
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 pt-2">
@@ -717,7 +748,7 @@ export default function KirokuClient() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 border-2 border-white px-8 py-4 text-base font-bold uppercase tracking-wider bg-white text-black hover:bg-gray-200 transition-colors duration-200 min-w-[220px]"
             >
-              <span>Start Writing Free</span>
+              <span>{t("bottomCta.ctaPrimary")}</span>
               <ArrowRight className="w-4 h-4" />
             </a>
             <a
@@ -726,7 +757,7 @@ export default function KirokuClient() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 border-2 border-gray-600 px-8 py-4 text-base font-bold uppercase tracking-wider bg-transparent text-white hover:border-white transition-colors duration-200 min-w-[220px]"
             >
-              <span>View Full Site</span>
+              <span>{t("bottomCta.ctaSecondary")}</span>
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>

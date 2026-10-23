@@ -1,20 +1,30 @@
-import React from "react";
-import Link from "next/link";
-import siteData from "../data/site.json";
-import Logo from "./Logo";
+"use client";
 
-export default function Header() {
+import React from "react";
+import siteData from "../data/site.json";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { useI18n } from "@/i18n/context";
+
+interface HeaderProps {
+  bookCallLabel?: string;
+}
+
+export default function Header({ bookCallLabel }: HeaderProps) {
+  const { t } = useI18n();
+  const label = bookCallLabel ?? t("common.actions.bookCall");
+
   return (
-    <header
-      className="animate-in fixed top-0 left-0 md:left-[64px] right-0 z-40 flex items-center justify-end px-4 md:px-8 py-3 md:py-4 bg-transparent pointer-events-none transition-[left] duration-300"
-    >
+    <header className="animate-in fixed top-0 left-0 md:left-[64px] right-0 z-40 flex items-center justify-end px-4 md:px-8 py-3 md:py-4 bg-transparent pointer-events-none transition-[left] duration-300">
       <div className="flex items-center gap-2 md:gap-4 pointer-events-auto">
+        {/* LanguageSwitcher handles live locale switching */}
+        <LanguageSwitcher />
+
         <a
           href="https://cal.com/ullaskunder"
           className="btn-primary hidden md:inline-flex"
           style={{ padding: "0.5rem 1rem", fontSize: "0.75rem" }}
         >
-          Book a Call →
+          {label} →
         </a>
 
         <a

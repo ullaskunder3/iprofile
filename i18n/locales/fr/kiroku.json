@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "liveBadge": "En ligne — Gratuit",
+    "title": "Kiroku.",
+    "subtitle": "Là où la vitesse rencontre la sérénité pour votre écriture.",
+    "description": "Une bibliothèque vivante minimaliste et ultra-rapide pour écrire, organiser et capturer des idées. Aucun encombrement. Aucune fenêtre surgissante superflue. Rendu Markdown instantané et persistance edge transparente.",
+    "ctaPrimary": "Commencer à écrire gratuitement",
+    "ctaSecondary": "En savoir plus",
+    "sandboxNote": "Bac à sable gratuit · Sans carte de crédit ni compte",
+    "features": {
+      "typewriter": "Mode machine à écrire",
+      "katex": "Mathématiques KaTeX",
+      "edgeSync": "Synchronisation edge",
+      "oneClickExport": "Exportation en 1 clic"
+    }
+  },
+  "videoDemo": {
+    "canvasTitle": "Aperçu du canevas de Kiroku",
+    "livePreview": "Aperçu en direct",
+    "openApp": "Ouvrir l'application"
+  },
+  "features": {
+    "tag": "Ingénierie sans distraction",
+    "heading": "Façonné pour une pensée ininterrompue",
+    "subtext": "Chaque interaction est calibrée pour une réactivité ultrarapide et une élégance discrète.",
+    "card1Title": "Rythme typographique fluide",
+    "card1Desc": "Interligne soigneusement réglé, approche optique et mise en page responsive pour une lecture sans effort et un flux d'écriture naturel.",
+    "card1Tags": "Approche optique · Marges adaptatives · Contraste serein",
+    "card2Title": "Une écriture sans effort et rapide",
+    "card2Desc": "Aperçu Markdown instantané, mathématiques interactifs et blocs de code en direct avec zéro latence et une réponse instantanée à chaque frappe.",
+    "card2Tags": "Latence sub-milliseconde · Formules KaTeX · Coloration syntaxique en direct",
+    "trustTag": "Confiance + contrôle",
+    "trustTitle": "Vos notes. Votre choix. Toujours.",
+    "trustDesc": "Commencez à écrire localement. Quand vous êtes prêt à sauvegarder dans le cloud, actionnez un interrupteur. Vous changez d'avis ? Votre brouillon local reste en sécurité. Ne perdez jamais votre travail, ne vous sentez jamais enfermé.",
+    "trustItem1": "Écrivez hors ligne, synchronisez à tout moment",
+    "trustItem2": "Conservez une copie locale même après synchronisation",
+    "trustItem3": "Désynchronisez sans perdre un seul mot",
+    "trustItem4": "Reprenez la synchronisation quand vous le souhaitez"
+  },
+  "hierarchy": {
+    "tag": "Hiérarchie claire",
+    "heading": "Arbre de connaissances structuré à 4 niveaux",
+    "subtext": "Une organisation simple et intuitive pour vos notes, guides, livres et base de connaissances personnelle.",
+    "level1": {
+      "level": "Niveau 01 · Racine",
+      "title": "Bibliothèque",
+      "desc": "Espace de travail racine, personnel ou d'entreprise. Abrite tout votre écosystème de livres."
+    },
+    "level2": {
+      "level": "Niveau 02 · Module",
+      "title": "Livre",
+      "desc": "Module dédié à un sujet ou un projet, avec titre personnalisé et couleur d'accent de marque."
+    },
+    "level3": {
+      "level": "Niveau 03 · Groupe",
+      "title": "Chapitre",
+      "desc": "Regroupement logique de dossiers pour organiser les documents en thèmes cohérents."
+    },
+    "level4": {
+      "level": "Niveau 04 · Document",
+      "title": "Page",
+      "desc": "Canevas sans distraction avec Markdown, formules mathématiques, code en direct et médias."
+    },
+    "pathHierarchy": "Hiérarchie des chemins :",
+    "breadcrumbs": "Fil d'Ariane bidirectionnel"
+  },
+  "roadmap": {
+    "tag": "En développement actif · Horizons futurs",
+    "heading": "Grande architecture. Zéro superflu.",
+    "subtext": "Conçu sur des fondations légères. Propulsé par le soutien des premiers abonnés pour faire évoluer une infrastructure edge dédiée sur AWS et des outils visuels.",
+    "mindCanvasTitle": "Canevas de l'esprit",
+    "mindCanvasSub": "Graphe de nœuds bidirectionnel et cartographie visuelle",
+    "mindCanvasStatus": "En développement",
+    "activeBadge": "ACTIF",
+    "node1": {
+      "label": "NŒUD 01",
+      "title": "Pensée centrale",
+      "sub": "Capture Markdown brute"
+    },
+    "node2": {
+      "label": "NŒUD 02",
+      "title": "LaTeX et démonstrations",
+      "sub": "Équations interactives"
+    },
+    "node3": {
+      "label": "NŒUD 03",
+      "title": "Sortie du coffre",
+      "sub": "Synchronisation multi-appareils"
+    },
+    "mindCanvasFooter": "Reliez notes, formules et diagrammes en des planches visuelles infinies",
+    "mindCanvasBacker": "Zéro surcoût pour les contributeurs",
+    "richMediaTitle": "Hub multimédia enrichi",
+    "richMediaSub": "Audio et mémos vocaux",
+    "richMediaStatus": "Bientôt disponible",
+    "voiceMemoStream": "Flux de mémos vocaux",
+    "voiceMemoTime": "02:14 / 04:30",
+    "richMediaFooter": "Lecteurs de formes d'onde audio natifs et intégrations vidéo 16:9",
+    "infraTitle": "Feuille de route d'infrastructure et apportez vos propres clés",
+    "infraSub": "Des fondations locales légères à l'échelle AWS d'entreprise dédiée",
+    "infraTag": "Évoluer avec le soutien des contributeurs",
+    "infraItem1": {
+      "num": "01 / Moteur actuel",
+      "title": "Local-first et SQLite Edge",
+      "desc": "Persistance locale sans superflu, réponse sub-milliseconde et confidentialité totale."
+    },
+    "infraItem2": {
+      "num": "02 / Montée en charge AWS dédiée",
+      "title": "AWS S3 et CDN média",
+      "desc": "Montée en charge du stockage d'assets S3 haute vitesse et de la synchronisation multi-régions distribuée pour les abonnés."
+    },
+    "infraItem3": {
+      "num": "03 / Apportez vos propres clés (BYOK)",
+      "title": "Clés API privées directes",
+      "desc": "Branchez votre OpenAI privé, Claude ou des buckets S3 personnalisés, sans aucune marge."
+    },
+    "subscriberNote": "Les premiers abonnés Lite Power débloquent toutes les futures mises à niveau d'infrastructure sans surcoût.",
+    "privacyNote": "Confidentialité d'abord · Zéro marge d'intermédiaire"
+  },
+  "pricing": {
+    "tag": "Tarification transparente",
+    "heading": "Structure tarifaire claire",
+    "subtext": "Commencez à écrire dans votre bac à sable serein gratuitement, ou passez à la vitesse supérieure avec une échelle infinie et une sauvegarde dans le cloud.",
+    "tier1": {
+      "tier": "Palier 1",
+      "badge": "Bac à sable gratuit",
+      "title": "Bac à sable serein",
+      "desc": "Pour les penseurs indépendants, les étudiants et les preneurs de notes occasionnels.",
+      "price": "0,00 $",
+      "period": "/ pour toujours",
+      "guarantee": "✓ Sans carte de crédit ni compte",
+      "item1": "Notes locales illimitées : écrivez librement sur votre appareil",
+      "item2": "Rendu complet de Markdown et des mathématiques KaTeX",
+      "item3": "Sauvegarde automatique instantanée dans le stockage du navigateur",
+      "item4": "Hiérarchie de connaissances à 4 niveaux (Bibliothèque → Livre → Chapitre → Page)",
+      "item5": "Prise en charge des diagrammes Mermaid",
+      "item6": "Exportation Markdown et JSON en 1 clic",
+      "item7": "Mode machine à écrire",
+      "cta": "Commencer à écrire gratuitement"
+    },
+    "tier2": {
+      "tier": "Palier 2",
+      "badge": "Lite Power (accès anticipé)",
+      "title": "Lite Power",
+      "desc": "Pour les utilisateurs avancés qui veulent la synchronisation cloud, une échelle illimitée et des fonctions avancées.",
+      "price": "5 $",
+      "period": "/ mois",
+      "guarantee": "✓ Prix de contributeur précoce — figé à vie",
+      "item1": "Tout ce qui est inclus dans le bac à sable serein",
+      "item2": "Synchronisation cloud et accès multi-appareils",
+      "item3": "Stockage cloud illimité",
+      "item4": "Exportation PDF (sans filigrane)",
+      "item5": "Support prioritaire",
+      "item6": "Toutes les futures fonctions sans surcoût",
+      "item7": "Canevas de l'esprit et hub multimédia enrichi (dès leur mise en ligne)",
+      "cta": "Obtenir Lite Power"
+    }
+  },
+  "bottomCta": {
+    "badge": "EN LIGNE — COMMENCEZ GRATUITEMENT",
+    "heading": "« Moins de bruit. Plus de clarté. »",
+    "description": "Quand vos outils se font discrets, vos idées prennent vie. Aucun compte requis pour commencer. Essayez Kiroku gratuitement dès aujourd'hui.",
+    "ctaPrimary": "Commencer à écrire gratuitement",
+    "ctaSecondary": "Voir le site complet"
+  }
+}

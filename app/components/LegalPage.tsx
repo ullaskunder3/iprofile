@@ -5,10 +5,16 @@ import Footer from "./Footer";
 interface LegalPageProps {
   title: string;
   lastUpdated: string;
+  effectiveDateLabel?: string;
   children: React.ReactNode;
 }
 
-export default function LegalPage({ title, lastUpdated, children }: LegalPageProps) {
+export default function LegalPage({
+  title,
+  lastUpdated,
+  effectiveDateLabel = "Effective Date",
+  children,
+}: LegalPageProps) {
   return (
     <>
       <div className="noise-overlay" />
@@ -45,7 +51,7 @@ export default function LegalPage({ title, lastUpdated, children }: LegalPagePro
               fontWeight: 600
             }}
           >
-            Effective Date: {lastUpdated}
+            {effectiveDateLabel}: {lastUpdated}
           </p>
         </div>
 

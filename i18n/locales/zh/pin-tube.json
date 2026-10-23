@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "tag": "精选于 Chrome 应用商店",
+    "title": "Pin-Tube.",
+    "subtitle": "再也不丢失任何一个视频。",
+    "description": "一款体验原生、智能易用的 Chrome 扩展，将简洁的图钉图标直接嵌入 YouTube 视频播放器中。让你的视频随手可得，无需堆满书签栏；还能永久隐藏 Shorts（短视频）板块和标签推荐芯片，帮你戒掉无休止刷视频。",
+    "cta": "前往 Chrome 应用商店获取"
+  },
+  "frustration": {
+    "title": "痛点",
+    "lostVideosTitle": "视频丢失：",
+    "lostVideosDesc": "你看了一个视频，合上笔记本电脑，之后却怎么也找不到它了。用浏览器自带书签又笨又麻烦，要点好多下，还把书签栏塞得满满当当。",
+    "doomscrollingTitle": "无休止刷视频：",
+    "doomscrollingDesc": "YouTube 首页塞满了让人分心的 \"Shorts\" 板块，让你一刷就停不下来，还有你从来用不到的标签推荐芯片。"
+  },
+  "plan": {
+    "title": "解决方案",
+    "item1": "在 YouTube 视频播放器中直接加入一个简洁的图钉图标。",
+    "item2": "在 YouTube 首页最顶部注入一排小巧自然的“已固定视频”。",
+    "item3": "新增永久隐藏 Shorts 和标签的功能。",
+    "item4": "将代码打磨到\"资深工程师\"水准：快速、整洁、压缩混淆，防止被轻易复制。"
+  },
+  "feature1": {
+    "seamlessUiTitle1": "无缝界面",
+    "seamlessUiTitle2": "集成",
+    "seamlessUiDesc": "我们编写了一个智能脚本，耐心等待 YouTube 视频播放器加载完成，然后在原生设置齿轮按钮旁边注入一个自定义的图钉 SVG 按钮。它看起来就和原生按钮一模一样。",
+    "gridParityTitle": "动态网格对齐",
+    "gridParityDesc": "为了让首页上的\"已固定视频\"一排看起来像原生组件，我们接入了 YouTube 的内部 CSS 变量，并使用了 ResizeObserver。当 YouTube 的网格调整尺寸时，我们的固定视频会完美适配、同步调整列数，并无缝跟随原生的深色/浅色模式。"
+  },
+  "feature2": {
+    "smartResumeTitle1": "\"智能续播\"",
+    "smartResumeTitle2": "引擎",
+    "smartResumeDesc": "我们不想只给你一个返回视频的链接，而是要让你从上次中断的地方继续播放。我们为 pause 和 visibilitychange 事件添加了静默监听器。你一暂停或切换标签页，我们立刻保存你的确切播放时间戳，并将其追加到视频 URL 中。",
+    "distractionTitle": "干扰屏蔽",
+    "distractionDesc": "我们构建了一个带开关按钮的弹出菜单。开启后，我们的 CSS 会彻底清除诱发刷视频的元素：隐藏 Shorts 侧边栏链接、Shorts 网格板块以及标签推荐芯片。"
+  },
+  "extra": {
+    "tabMgmtTitle": "智能标签页管理",
+    "tabMgmtDesc": "为防止重复打开\"管理视频\"标签页，我们为扩展申请了 tabs 权限。后台 service worker 会智能地检索已打开的标签页——如果仪表盘已经打开，它会直接把你的屏幕切换过去，而不再新开一个。",
+    "onboardingTitle": "新手引导与代码混淆",
+    "onboardingDesc": "我们打造了一个自动展示的新手引导页面，教会用户如何固定视频。我们使用 Vite 和 Terser 将代码压缩为单一的高强度混淆构建产物，在保护核心逻辑的同时，完全符合 Chrome 应用商店的政策要求。"
+  },
+  "privacy": "隐私政策"
+}

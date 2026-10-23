@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "liveBadge": "Live — Free to Use",
+    "title": "Kiroku.",
+    "subtitle": "Where speed meets serenity for your writing.",
+    "description": "A minimalist, high-speed living library for writing, organization, and ideas. No clutter. No redundant popups. Instant markdown rendering and seamless edge persistence.",
+    "ctaPrimary": "Start Writing Free",
+    "ctaSecondary": "Learn More",
+    "sandboxNote": "Free Sandbox · No credit card or account needed",
+    "features": {
+      "typewriter": "Typewriter Focus",
+      "katex": "KaTeX Math",
+      "edgeSync": "Edge Sync",
+      "oneClickExport": "1-Click Export"
+    }
+  },
+  "videoDemo": {
+    "canvasTitle": "Kiroku Canvas Preview",
+    "livePreview": "Live Preview",
+    "openApp": "Open App"
+  },
+  "features": {
+    "tag": "Distraction-Free Engineering",
+    "heading": "Crafted for Uninterrupted Thought",
+    "subtext": "Every interaction is calibrated for high-speed responsiveness and quiet elegance.",
+    "card1Title": "Fluid Typography Rhythm",
+    "card1Desc": "Carefully tuned line-height, optical tracking, and responsive layout for effortless reading and natural writing flow.",
+    "card1Tags": "Optical tracking · Adaptive margins · Serene contrast",
+    "card2Title": "Effortless, Fast Writing",
+    "card2Desc": "Instant markdown preview, interactive math and live code blocks with zero lag and instant keystroke response.",
+    "card2Tags": "Sub-millisecond latency · KaTeX formulas · Live syntax",
+    "trustTag": "Trust + Control",
+    "trustTitle": "Your notes. Your choice. Always.",
+    "trustDesc": "Start writing locally. When you're ready to back up to the cloud, flip a switch. Change your mind? Your local draft stays safe. Never lose work, never feel locked in.",
+    "trustItem1": "Write offline, sync anytime",
+    "trustItem2": "Keep a local copy even after syncing",
+    "trustItem3": "Unsync without losing a word",
+    "trustItem4": "Resume syncing whenever you want"
+  },
+  "hierarchy": {
+    "tag": "Clean Hierarchy",
+    "heading": "Structured 4-Tier Knowledge Tree",
+    "subtext": "Simple, intuitive organization for your notes, guides, books, and personal knowledge base.",
+    "level1": {
+      "level": "Level 01 · Root",
+      "title": "Library",
+      "desc": "Company or personal root workspace. Houses your complete ecosystem of books."
+    },
+    "level2": {
+      "level": "Level 02 · Module",
+      "title": "Book",
+      "desc": "Dedicated subject or project module with custom title and brand accent color."
+    },
+    "level3": {
+      "level": "Level 03 · Group",
+      "title": "Chapter",
+      "desc": "Logical folder grouping to organize documents into coherent topics."
+    },
+    "level4": {
+      "level": "Level 04 · Document",
+      "title": "Page",
+      "desc": "Distraction-free canvas with markdown, math formulas, live code, and media."
+    },
+    "pathHierarchy": "Path Hierarchy:",
+    "breadcrumbs": "Bi-directional Breadcrumbs"
+  },
+  "roadmap": {
+    "tag": "In Active Development · Future Horizons",
+    "heading": "Big Architecture. Zero Bloat.",
+    "subtext": "Engineered on lean foundations. Powered by early subscriber backing to scale dedicated AWS edge infrastructure and visual tools.",
+    "mindCanvasTitle": "Mind Canvas",
+    "mindCanvasSub": "Bi-directional Node Graph & Visual Mapping",
+    "mindCanvasStatus": "In Development",
+    "activeBadge": "ACTIVE",
+    "node1": {
+      "label": "NODE 01",
+      "title": "Core Thought",
+      "sub": "Raw markdown capture"
+    },
+    "node2": {
+      "label": "NODE 02",
+      "title": "LaTeX & Proofs",
+      "sub": "Interactive equations"
+    },
+    "node3": {
+      "label": "NODE 03",
+      "title": "Vault Release",
+      "sub": "Multi-device sync"
+    },
+    "mindCanvasFooter": "Connects notes, formulas & diagrams into infinite visual boards",
+    "mindCanvasBacker": "Zero Surcharge for Backers",
+    "richMediaTitle": "Rich Media Hub",
+    "richMediaSub": "Audio & Voice Memos",
+    "richMediaStatus": "Upcoming",
+    "voiceMemoStream": "Voice Memo Stream",
+    "voiceMemoTime": "02:14 / 04:30",
+    "richMediaFooter": "Native audio waveform players & 16:9 video embeds",
+    "infraTitle": "Infrastructure Roadmap & Bring Your Own Keys",
+    "infraSub": "From lean local foundation to dedicated enterprise AWS scale",
+    "infraTag": "Scaling with Supporter Backing",
+    "infraItem1": {
+      "num": "01 / Current Engine",
+      "title": "Local-First & SQLite Edge",
+      "desc": "Zero-bloat local persistence, sub-millisecond response, and complete privacy."
+    },
+    "infraItem2": {
+      "num": "02 / Dedicated AWS Scaling",
+      "title": "AWS S3 & Media CDN",
+      "desc": "Scaling high-speed S3 asset storage and distributed multi-region sync for subscribers."
+    },
+    "infraItem3": {
+      "num": "03 / Bring Your Own Key (BYOK)",
+      "title": "Direct Private API Keys",
+      "desc": "Plug in private OpenAI, Claude, or custom S3 buckets with zero markup."
+    },
+    "subscriberNote": "Early Lite Power subscribers unlock all future infrastructure upgrades at zero surcharge.",
+    "privacyNote": "Privacy-First · Zero Middleman Markup"
+  },
+  "pricing": {
+    "tag": "Transparent Pricing",
+    "heading": "Marketable Pricing Structure",
+    "subtext": "Start writing in your serene sandbox for free, or power up with infinite scale and cloud backup.",
+    "tier1": {
+      "tier": "Tier 1",
+      "badge": "Free Sandbox",
+      "title": "Serene Sandbox",
+      "desc": "For solo thinkers, students, and casual note-takers.",
+      "price": "$0.00",
+      "period": "/ forever",
+      "guarantee": "✓ No credit card or account required",
+      "item1": "Unlimited Local Notes: Write freely on your device",
+      "item2": "Full Markdown & KaTeX Math rendering",
+      "item3": "Instant auto-save to browser storage",
+      "item4": "4-Tier Knowledge Hierarchy (Library → Book → Chapter → Page)",
+      "item5": "Mermaid Diagram support",
+      "item6": "1-Click Markdown & JSON Export",
+      "item7": "Typewriter Focus Mode",
+      "cta": "Start Writing Free"
+    },
+    "tier2": {
+      "tier": "Tier 2",
+      "badge": "Lite Power (Early Access)",
+      "title": "Lite Power",
+      "desc": "For power users who want cloud sync, unlimited scale & advanced features.",
+      "price": "$5",
+      "period": "/ month",
+      "guarantee": "✓ Early backer price — locked in forever",
+      "item1": "Everything in Serene Sandbox",
+      "item2": "Cloud Sync & Multi-Device Access",
+      "item3": "Unlimited Cloud Storage",
+      "item4": "PDF Export (Watermark-Free)",
+      "item5": "Priority support",
+      "item6": "All future features at zero surcharge",
+      "item7": "Mind Canvas & Rich Media Hub (when live)",
+      "cta": "Get Lite Power"
+    }
+  },
+  "bottomCta": {
+    "badge": "LIVE — START FOR FREE",
+    "heading": "\"Less noise. More clarity.\"",
+    "description": "When your tools get out of the way, your ideas come alive. No account needed to start. Try Kiroku free today.",
+    "ctaPrimary": "Start Writing Free",
+    "ctaSecondary": "View Full Site"
+  }
+}

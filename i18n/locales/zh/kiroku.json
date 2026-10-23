@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "liveBadge": "实时体验 — 免费使用",
+    "title": "Kiroku.",
+    "subtitle": "为你的写作，让速度与宁静相遇。",
+    "description": "一个极简、高速的活文档库，用于写作、整理与灵感记录。毫无冗余，没有烦人的弹窗。即时 Markdown 渲染，无缝的边缘持久化。",
+    "ctaPrimary": "免费开始写作",
+    "ctaSecondary": "了解更多",
+    "sandboxNote": "免费沙盒 · 无需信用卡或账号",
+    "features": {
+      "typewriter": "打字机专注模式",
+      "katex": "KaTeX 数学公式",
+      "edgeSync": "边缘同步",
+      "oneClickExport": "一键导出"
+    }
+  },
+  "videoDemo": {
+    "canvasTitle": "Kiroku 画布预览",
+    "livePreview": "实时预览",
+    "openApp": "打开应用"
+  },
+  "features": {
+    "tag": "无干扰工程",
+    "heading": "为不间断的思考而打造",
+    "subtext": "每一次交互都经过校准，只为高速响应与静谧优雅。",
+    "card1Title": "流畅的排版节奏",
+    "card1Desc": "精心调校的行高、光学字距与响应式布局，让阅读毫不费力，写作自然流畅。",
+    "card1Tags": "光学字距 · 自适应边距 · 宁静对比度",
+    "card2Title": "轻松高效的写作",
+    "card2Desc": "即时 Markdown 预览、交互式数学公式与实时代码块，零延迟、击键即响应。",
+    "card2Tags": "亚毫秒级延迟 · KaTeX 公式 · 实时语法高亮",
+    "trustTag": "信任 + 掌控",
+    "trustTitle": "你的笔记，你做主。始终如此。",
+    "trustDesc": "先在本地写作。当你准备好备份到云端时，只需拨动一个开关。改主意了？你的本地草稿依然安全。绝不丢失成果，也绝不被绑定。",
+    "trustItem1": "离线写作，随时同步",
+    "trustItem2": "同步之后仍保留本地副本",
+    "trustItem3": "取消同步不丢失任何一个字",
+    "trustItem4": "随时恢复同步"
+  },
+  "hierarchy": {
+    "tag": "清晰的层级",
+    "heading": "结构化的四层知识树",
+    "subtext": "简洁、直观的组织方式，管理你的笔记、指南、书籍与个人知识库。",
+    "level1": {
+      "level": "层级 01 · 根",
+      "title": "书库",
+      "desc": "公司或个人的根工作区。承载你完整的书籍生态。"
+    },
+    "level2": {
+      "level": "层级 02 · 模块",
+      "title": "书",
+      "desc": "专属的主题或项目模块，可自定义标题与品牌强调色。"
+    },
+    "level3": {
+      "level": "层级 03 · 分组",
+      "title": "章节",
+      "desc": "逻辑文件夹分组，将文档整理成连贯的主题。"
+    },
+    "level4": {
+      "level": "层级 04 · 文档",
+      "title": "页面",
+      "desc": "无干扰画布，支持 Markdown、数学公式、实时代码与多媒体。"
+    },
+    "pathHierarchy": "路径层级：",
+    "breadcrumbs": "双向面包屑导航"
+  },
+  "roadmap": {
+    "tag": "积极开发中 · 未来展望",
+    "heading": "大架构，零臃肿。",
+    "subtext": "构建于精简的地基之上。依靠早期订阅者的支持，扩展专用 AWS 边缘基础设施与可视化工具。",
+    "mindCanvasTitle": "思维画布",
+    "mindCanvasSub": "双向节点图与可视化映射",
+    "mindCanvasStatus": "开发中",
+    "activeBadge": "激活中",
+    "node1": {
+      "label": "节点 01",
+      "title": "核心想法",
+      "sub": "原始 Markdown 捕捉"
+    },
+    "node2": {
+      "label": "节点 02",
+      "title": "LaTeX 与证明",
+      "sub": "交互式方程"
+    },
+    "node3": {
+      "label": "节点 03",
+      "title": "知识库发布",
+      "sub": "多设备同步"
+    },
+    "mindCanvasFooter": "将笔记、公式与图表连接成无限的可视化画板",
+    "mindCanvasBacker": "支持者零加价",
+    "richMediaTitle": "富媒体中心",
+    "richMediaSub": "音频与语音备忘录",
+    "richMediaStatus": "即将推出",
+    "voiceMemoStream": "语音备忘录流",
+    "voiceMemoTime": "02:14 / 04:30",
+    "richMediaFooter": "原生音频波形播放器与 16:9 视频嵌入",
+    "infraTitle": "基础设施路线图与自带密钥",
+    "infraSub": "从精简的本地地基，到专用的企业级 AWS 规模",
+    "infraTag": "借助支持者的力量扩展",
+    "infraItem1": {
+      "num": "01 / 当前引擎",
+      "title": "本地优先与 SQLite 边缘存储",
+      "desc": "零臃肿的本地持久化、亚毫秒级响应、完全的隐私保护。"
+    },
+    "infraItem2": {
+      "num": "02 / 专用 AWS 扩展",
+      "title": "AWS S3 与媒体 CDN",
+      "desc": "为订阅者扩展高速 S3 资产存储与分布式多区域同步。"
+    },
+    "infraItem3": {
+      "num": "03 / 自带密钥（BYOK）",
+      "title": "直连私有 API 密钥",
+      "desc": "接入私有的 OpenAI、Claude 或自定义 S3 存储桶，零加价。"
+    },
+    "subscriberNote": "Lite Power 早期订阅者可零加价解锁所有未来基础设施升级。",
+    "privacyNote": "隐私优先 · 中间商零加价"
+  },
+  "pricing": {
+    "tag": "透明定价",
+    "heading": "一目了然的定价方案",
+    "subtext": "在你的宁静沙盒中免费开始写作，或升级获得无限扩展与云端备份。",
+    "tier1": {
+      "tier": "第 1 档",
+      "badge": "免费沙盒",
+      "title": "宁静沙盒",
+      "desc": "适合独立思考者、学生与轻度笔记用户。",
+      "price": "$0.00",
+      "period": "/ 永久免费",
+      "guarantee": "✓ 无需信用卡或账号",
+      "item1": "无限本地笔记：在你的设备上自由写作",
+      "item2": "完整 Markdown 与 KaTeX 数学公式渲染",
+      "item3": "即时自动保存到浏览器存储",
+      "item4": "四层知识层级（书库 → 书 → 章节 → 页面）",
+      "item5": "Mermaid 图表支持",
+      "item6": "一键导出 Markdown 与 JSON",
+      "item7": "打字机专注模式",
+      "cta": "免费开始写作"
+    },
+    "tier2": {
+      "tier": "第 2 档",
+      "badge": "Lite Power（早期体验）",
+      "title": "Lite Power",
+      "desc": "适合需要云同步、无限扩展与高级功能的重度用户。",
+      "price": "$5",
+      "period": "/ 月",
+      "guarantee": "✓ 早期支持者价格 — 永久锁定",
+      "item1": "包含“宁静沙盒”全部功能",
+      "item2": "云同步与多设备访问",
+      "item3": "无限云存储",
+      "item4": "PDF 导出（无水印）",
+      "item5": "优先支持",
+      "item6": "所有未来功能零加价",
+      "item7": "思维画布与富媒体中心（上线后可用）",
+      "cta": "获取 Lite Power"
+    }
+  },
+  "bottomCta": {
+    "badge": "已上线 — 免费开始",
+    "heading": "“少一点噪音，多一分清明。”",
+    "description": "当工具不再挡路，创意便自然生长。无需账号即可开始。今天就免费试用 Kiroku。",
+    "ctaPrimary": "免费开始写作",
+    "ctaSecondary": "查看完整网站"
+  }
+}

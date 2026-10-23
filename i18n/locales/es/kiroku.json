@@ -1,0 +1,166 @@
+{
+  "hero": {
+    "liveBadge": "En vivo — Gratis",
+    "title": "Kiroku.",
+    "subtitle": "Donde la velocidad se encuentra con la serenidad para tu escritura.",
+    "description": "Una biblioteca viva minimalista y de alta velocidad para escribir, organizar y capturar ideas. Sin desorden. Sin ventanas emergentes redundantes. Renderizado instantáneo de Markdown y persistencia edge sin costuras.",
+    "ctaPrimary": "Empieza a escribir gratis",
+    "ctaSecondary": "Saber más",
+    "sandboxNote": "Sandbox gratuito · Sin tarjeta de crédito ni cuenta",
+    "features": {
+      "typewriter": "Enfoque de máquina de escribir",
+      "katex": "Matemáticas KaTeX",
+      "edgeSync": "Sincronización edge",
+      "oneClickExport": "Exportación en 1 clic"
+    }
+  },
+  "videoDemo": {
+    "canvasTitle": "Vista previa del lienzo de Kiroku",
+    "livePreview": "Vista previa en vivo",
+    "openApp": "Abrir la aplicación"
+  },
+  "features": {
+    "tag": "Ingeniería sin distracciones",
+    "heading": "Creado para el pensamiento ininterrumpido",
+    "subtext": "Cada interacción está calibrada para una respuesta ultrarrápida y una elegancia silenciosa.",
+    "card1Title": "Ritmo tipográfico fluido",
+    "card1Desc": "Interlineado cuidadosamente ajustado, interletraje óptico y diseño responsivo para una lectura sin esfuerzo y un flujo de escritura natural.",
+    "card1Tags": "Interletraje óptico · Márgenes adaptativos · Contraste sereno",
+    "card2Title": "Escritura fluida y rápida",
+    "card2Desc": "Vista previa instantánea de Markdown, matemáticas interactivas y bloques de código en vivo con cero latencia y respuesta instantánea a cada tecla.",
+    "card2Tags": "Latencia submilisegundo · Fórmulas KaTeX · Sintaxis en vivo",
+    "trustTag": "Confianza + control",
+    "trustTitle": "Tus notas. Tu decisión. Siempre.",
+    "trustDesc": "Empieza a escribir localmente. Cuando quieras hacer una copia de seguridad en la nube, activa un interruptor. ¿Cambias de opinión? Tu borrador local sigue a salvo. Nunca pierdas tu trabajo, nunca te sientas atado.",
+    "trustItem1": "Escribe sin conexión, sincroniza cuando quieras",
+    "trustItem2": "Conserva una copia local incluso después de sincronizar",
+    "trustItem3": "Desincroniza sin perder una sola palabra",
+    "trustItem4": "Reanuda la sincronización cuando quieras"
+  },
+  "hierarchy": {
+    "tag": "Jerarquía limpia",
+    "heading": "Árbol de conocimiento estructurado de 4 niveles",
+    "subtext": "Organización simple e intuitiva para tus notas, guías, libros y base de conocimiento personal.",
+    "level1": {
+      "level": "Nivel 01 · Raíz",
+      "title": "Biblioteca",
+      "desc": "Espacio de trabajo raíz, personal o de empresa. Alberga todo tu ecosistema de libros."
+    },
+    "level2": {
+      "level": "Nivel 02 · Módulo",
+      "title": "Libro",
+      "desc": "Módulo dedicado a un tema o proyecto, con título personalizado y color de marca."
+    },
+    "level3": {
+      "level": "Nivel 03 · Grupo",
+      "title": "Capítulo",
+      "desc": "Agrupación lógica de carpetas para organizar los documentos en temas coherentes."
+    },
+    "level4": {
+      "level": "Nivel 04 · Documento",
+      "title": "Página",
+      "desc": "Lienzo sin distracciones con Markdown, fórmulas matemáticas, código en vivo y medios."
+    },
+    "pathHierarchy": "Jerarquía de rutas:",
+    "breadcrumbs": "Migas de pan bidireccionales"
+  },
+  "roadmap": {
+    "tag": "En desarrollo activo · Horizontes futuros",
+    "heading": "Gran arquitectura. Cero redundancia.",
+    "subtext": "Ingeniería sobre cimientos ligeros. Impulsado por el respaldo de los primeros suscriptores para escalar infraestructura edge dedicada en AWS y herramientas visuales.",
+    "mindCanvasTitle": "Lienzo mental",
+    "mindCanvasSub": "Grafo de nodos bidireccional y mapas visuales",
+    "mindCanvasStatus": "En desarrollo",
+    "activeBadge": "ACTIVO",
+    "node1": {
+      "label": "NODO 01",
+      "title": "Idea central",
+      "sub": "Captura Markdown en bruto"
+    },
+    "node2": {
+      "label": "NODO 02",
+      "title": "LaTeX y demostraciones",
+      "sub": "Ecuaciones interactivas"
+    },
+    "node3": {
+      "label": "NODO 03",
+      "title": "Lanzamiento del vault",
+      "sub": "Sincronización multidispositivo"
+    },
+    "mindCanvasFooter": "Conecta notas, fórmulas y diagramas en lienzos visuales infinitos",
+    "mindCanvasBacker": "Cero recargo para los backers",
+    "richMediaTitle": "Centro de medios enriquecidos",
+    "richMediaSub": "Audio y notas de voz",
+    "richMediaStatus": "Próximamente",
+    "voiceMemoStream": "Flujo de notas de voz",
+    "voiceMemoTime": "02:14 / 04:30",
+    "richMediaFooter": "Reproductores de forma de onda de audio nativos e inserciones de video 16:9"
+    ,
+    "infraTitle": "Hoja de ruta de infraestructura y trae tus propias claves",
+    "infraSub": "Del cimiento local y ligero a la escala AWS empresarial dedicada",
+    "infraTag": "Escalar con el respaldo de los supporters",
+    "infraItem1": {
+      "num": "01 / Motor actual",
+      "title": "Local-first y SQLite Edge",
+      "desc": "Persistencia local sin redundancia, respuesta submilisegundo y privacidad total."
+    },
+    "infraItem2": {
+      "num": "02 / Escalado AWS dedicado",
+      "title": "AWS S3 y CDN de medios",
+      "desc": "Escalado del almacenamiento de assets S3 de alta velocidad y la sincronización multidistribuida para suscriptores."
+    },
+    "infraItem3": {
+      "num": "03 / Trae tus propias claves (BYOK)",
+      "title": "Claves API privadas directas",
+      "desc": "Conecta OpenAI privado, Claude o buckets S3 personalizados con cero recargo."
+    },
+    "subscriberNote": "Los primeros suscriptores de Lite Power desbloquean todas las futuras mejoras de infraestructura sin recargo alguno.",
+    "privacyNote": "Privacidad primero · Cero margen de intermediarios"
+  },
+  "pricing": {
+    "tag": "Precios transparentes",
+    "heading": "Estructura de precios clara",
+    "subtext": "Empieza a escribir en tu sandbox sereno gratis, o potencia con escala infinita y copia de seguridad en la nube.",
+    "tier1": {
+      "tier": "Nivel 1",
+      "badge": "Sandbox gratuito",
+      "title": "Sandbox sereno",
+      "desc": "Para pensadores independientes, estudiantes y usuarios ocasionales de notas.",
+      "price": "$0,00",
+      "period": "/ para siempre",
+      "guarantee": "✓ Sin tarjeta de crédito ni cuenta",
+      "item1": "Notas locales ilimitadas: escribe libremente en tu dispositivo",
+      "item2": "Renderizado completo de Markdown y matemáticas KaTeX",
+      "item3": "Autoguardado instantáneo en el almacenamiento del navegador",
+      "item4": "Jerarquía de conocimiento de 4 niveles (Biblioteca → Libro → Capítulo → Página)",
+      "item5": "Soporte de diagramas Mermaid",
+      "item6": "Exportación de Markdown y JSON en 1 clic",
+      "item7": "Modo enfoque de máquina de escribir",
+      "cta": "Empieza a escribir gratis"
+    },
+    "tier2": {
+      "tier": "Nivel 2",
+      "badge": "Lite Power (acceso anticipado)",
+      "title": "Lite Power",
+      "desc": "Para usuarios avanzados que quieren sincronización en la nube, escala ilimitada y funciones avanzadas.",
+      "price": "$5",
+      "period": "/ mes",
+      "guarantee": "✓ Precio de backer temprano — bloqueado para siempre",
+      "item1": "Todo lo incluido en Sandbox sereno",
+      "item2": "Sincronización en la nube y acceso multidispositivo",
+      "item3": "Almacenamiento en la nube ilimitado",
+      "item4": "Exportación a PDF (sin marca de agua)",
+      "item5": "Soporte prioritario",
+      "item6": "Todas las funciones futuras sin recargo",
+      "item7": "Lienzo mental y centro de medios enriquecidos (cuando estén disponibles)",
+      "cta": "Conseguir Lite Power"
+    }
+  },
+  "bottomCta": {
+    "badge": "EN VIVO — EMPIEZA GRATIS",
+    "heading": "«Menos ruido. Más claridad.»",
+    "description": "Cuando tus herramientas se apartan del camino, tus ideas cobran vida. No necesitas cuenta para empezar. Prueba Kiroku gratis hoy.",
+    "ctaPrimary": "Empieza a escribir gratis",
+    "ctaSecondary": "Ver el sitio completo"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "featuredTag": "Google 精选推荐",
+    "featuredLink": "Pin-Tube · Chrome 应用商店 →",
+    "titleLine1": "简单的软件，",
+    "titleLine2": "用心打造。",
+    "titleLine3": "",
+    "badge": "作品集 2026",
+    "description": "精选的轻量级、专注型工具集——用心打造，简化工作流，让创意更快上线。",
+    "exploreBtn": "浏览项目",
+    "githubBtn": "在 GitHub 上查看"
+  },
+  "stats": {
+    "installsLabel": "总安装量",
+    "installsSub": "累计 · Chrome 应用商店",
+    "activeLabel": "活跃用户",
+    "activeSub": "最近 30 天 · 月环比 +383%",
+    "newLabel": "新增安装",
+    "newSub": "最近 30 天 · 较上期 +29%"
+  },
+  "works": {
+    "heading": "精选作品",
+    "counter": "01 / 04",
+    "viewProject": "查看项目 →",
+    "items": {
+      "mypropad": {
+        "desc": "你已经拥有的那块触控板。通过手机浏览器轻松控制电脑，无需安装任何手机应用。"
+      },
+      "kanade": {
+        "desc": "一款合成器与 AI 音乐二重奏助手，旨在保证\"没有弹错的音符\"。"
+      },
+      "pin-tube": {
+        "desc": "一款体验原生的 Chrome 扩展，在 YouTube 播放器内直接加入图钉图标，并根除诱发刷视频的干扰元素。"
+      },
+      "phys-daily": {
+        "desc": "游戏化的物理挑战——高难度、实时答题对决。"
+      }
+    }
+  },
+  "journal": {
+    "heading": "日志",
+    "viewAll": "全部文章 →",
+    "items": {
+      "0": {
+        "date": "2026 年 4 月 23 日",
+        "title": "发布 PhysDaily：一位独立工程师的开发蓝图 →"
+      },
+      "1": {
+        "date": "2026 年 6 月 1 日",
+        "title": "打造 Pin-Tube：我如何做出一个能固定 YouTube 视频、戒掉无休止刷视频的 Chrome 扩展 →"
+      }
+    }
+  },
+  "projects": {
+    "sectionTag": "开源",
+    "sectionTitle": "我们的工具",
+    "sectionDesc": "每个项目都为解决真实问题而打造——小巧、专注、开源。",
+    "roles": {
+      "Creator / Lead Developer": "创建者 / 首席开发者",
+      "Creator / Developer": "创建者 / 开发者",
+      "Lead Developer": "首席开发者",
+      "Fullstack Developer": "全栈开发者"
+    },
+    "items": {
+      "kiroku": {
+        "tagline": "极简活文档库与无干扰工作区",
+        "desc": "一个极简、高速的活文档库，用于写作、整理与灵感记录。毫无冗余。即时 Markdown 渲染、KaTeX 数学公式，以及无缝的边缘持久化。",
+        "details": "Kiroku 是为技术团队、文档作者和个人知识库打造的实时极简活文档库。免费开放于 app.kiroku.xyz——无需注册账号。具备亚毫秒级边缘同步、动态光标物理效果、KaTeX 数学公式、Mermaid 图表，以及结构化的四层知识体系。曾获 Product Hunt 精选推荐。"
+      },
+      "mypropad": {
+        "tagline": "把你的手机变成高精度触控板",
+        "desc": "你已经拥有的那块触控板。通过手机浏览器轻松控制电脑，无需安装任何手机应用。",
+        "details": "MyProPad 将你的智能手机变成桌面端的高精度虚拟触控板，无需安装任何手机应用。基于 Go 服务器驱动 Linux 内核 uinput 子系统，配备 120Hz WebSocket 运动引擎、扫码即时配对和原生多点触控手势。"
+      },
+      "kanade": {
+        "tagline": "零挫败感的合成器与 AI 作曲家",
+        "desc": "一款合成器与 AI 音乐二重奏助手，旨在保证\"没有弹错的音符\"。",
+        "details": "Kanade 是一款高度专精的铃声合成器与 AI 作曲家。秉持\"没有弹错的音符\"的设计理念，它将你的键盘严格映射到精选音阶（如平调子 Hirajōshi），让每一次按键都悦耳动听。它还配备双语马尔可夫链 AI 作曲家进行实时二重奏、432 Hz 纯合成以及高速 WAV 导出，全部在浏览器中无缝运行。"
+      },
+      "pin-tube": {
+        "tagline": "智能 YouTube 视频固定器",
+        "desc": "一款体验原生的 Chrome 扩展，在 YouTube 播放器内直接加入图钉图标，并根除诱发刷视频的干扰元素。",
+        "details": "Pin-Tube 是一款旨在戒掉无休止刷视频、帮你追踪视频的智能 Chrome 扩展。它向播放器注入图钉按钮，隐藏 Shorts 和标签推荐芯片，并精确记住你上次看到的位置。曾获 Google 在 Chrome 应用商店精选推荐。"
+      },
+      "darvin-ide": {
+        "tagline": "即插即用的现代 C++/Qt IDE",
+        "desc": "一款对初学者友好的桌面 IDE，让你即时编写并运行 C、C++ 和 SDL3 程序——无需配置编译器。",
+        "details": "Darvin 旨在为学生找回\"开箱即用\"的体验。它消除了配置包含路径、库链接和环境变量的种种摩擦，让学生从第一分钟起就能专注于写代码。"
+      },
+      "swidomark": {
+        "tagline": "极简 SvelteKit Markdown 编辑器",
+        "desc": "基于 SvelteKit 和 Tauri 构建的轻量级实时 Markdown 编辑器——支持即时预览、剪贴板和本地存储持久化。",
+        "details": "SwidoMark 将 SvelteKit 的响应式速度与 Tauri 的轻量原生外壳相结合。由此诞生的 Markdown 编辑器启动即时、实时预览，内存占用仅为 Electron 应用的一小部分。专为重视专注而非功能堆砌的开发者与写作者打造。"
+      },
+      "turai-blog": {
+        "tagline": "本地优先的博客写作应用",
+        "desc": "基于 Tauri 和 React 构建的轻量级本地博客写作应用——用直观的交互式编辑器取代\"终端 + VS Code\"的旧工作流。",
+        "details": "Turai Blog 用一款干净、专用的编辑器取代了通过终端创建博客文章的繁琐流程。管理文章、预览内容、添加封面图——全部在 Tauri 与 React 驱动的快速本地环境中完成。"
+      },
+      "phys-daily": {
+        "tagline": "物理擂台",
+        "desc": "游戏化的物理挑战——高难度、实时答题对决。",
+        "details": "PhysDaily 是一款旨在锻炼思维的物理挑战应用。"
+      }
+    }
+  }
+}
