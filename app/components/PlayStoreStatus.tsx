@@ -67,7 +67,7 @@ export default function PlayStoreStatus() {
           lineHeight: 1.5,
           opacity: 0.9
         }}>
-          PhysDaily is now fully reviewed and ready to download!
+          Fiz-Day-Lee (formerly PhysDaily) is live and ready to download!
         </p>
       </div>
 

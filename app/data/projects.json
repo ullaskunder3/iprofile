@@ -242,29 +242,36 @@
     },
     {
         "id": "phys-daily",
-        "title": "PhysDaily",
-        "tagline": "The Physics Bowl",
-        "description": "Gamified physics challenges — high-stakes, real-time problem sets.",
+        "title": "PhysDaily (Fiz-Day-Lee)",
+        "tagline": "From Blank IDE to Google Play — Cross-Platform Mobile Challenge App",
+        "description": "A cross-platform daily analytical puzzle mobile app built with Flutter and Cloud Firestore, featuring a custom GameManager state loop, sub-10MB vector UI, and automated content pipeline.",
         "year": 2026,
-        "role": "Creator / Developer",
+        "role": "Creator / Full-Stack & Mobile Engineer",
         "status": "live",
         "liveUrl": "/phys-daily",
-        "repoUrl": null,
+        "repoUrl": "https://github.com/ullaskunder3/fiz-day-lee-cms",
         "achievements": [
-            "Gamified physics challenges",
-            "Real-time problem sets",
-            "Available on Google Play"
+            "Shipped cross-platform Flutter client to Google Play production review as a solo engineer",
+            "Built lightweight GameManager singleton state loop managing 7 PM synchronized daily unlock logic",
+            "Architected 3-tier decoupled repository system (Flutter App, AI CMS, Web Brand)",
+            "Optimized install footprint to under 10MB through vector-first UI (fluentui_system_icons) and runtime Firestore streaming",
+            "Implemented offline-first streak persistence using SharedPreferences",
+            "Secured mobile queries against bot scrapers using Firebase AppCheck device attestation",
+            "Successfully cleared Google Play's 14-day closed beta with 12 active cohort testers"
         ],
         "technologies": [
             "Flutter",
             "Dart",
-            "Firebase"
+            "Firebase Firestore",
+            "Firebase AppCheck",
+            "Node.js",
+            "SharedPreferences"
         ],
-        "details": "PhysDaily is a physics challenge app designed to sharpen your mind.",
+        "details": "PhysDaily is a daily physics and analytical deduction mobile game shipped solo to Google Play. Engineered with Flutter and Cloud Firestore, it features 60fps micro-animations, a clean ChangeNotifier-based GameManager singleton, sub-10MB APK optimization, and an offline-first persistence layer.",
         "gallery": [
             {
                 "src": "/img/phys-daily/image.png",
-                "alt": "PhysDaily interface"
+                "alt": "PhysDaily mobile app interface"
             }
         ]
     }

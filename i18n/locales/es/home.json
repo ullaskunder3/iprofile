@@ -33,7 +33,7 @@
         "desc": "Una extensión de Chrome con sensación nativa que añade un icono de chincheta directamente en el reproductor de YouTube y erradica las distracciones del doom-scrolling."
       },
       "phys-daily": {
-        "desc": "Desafíos de física gamificados — problemas en tiempo real y alto rendimiento académico."
+        "desc": "Juego móvil de acertijos de palabras diarios en 5 letras orquestado por agentes de IA con despliegue efímero en Firestore."
       }
     }
   },
@@ -98,9 +98,9 @@
         "details": "Turai Blog reemplaza la fricción de crear entradas de blog desde la terminal con un editor limpio y específico para la tarea. Gestiona entradas, previsualiza contenido y añade imágenes de portada — todo en un entorno local y rápido impulsado por Tauri y React."
       },
       "phys-daily": {
-        "tagline": "El torneo de física",
-        "desc": "Desafíos de física gamificados — problemas en tiempo real y alto rendimiento académico.",
-        "details": "PhysDaily es una aplicación de desafíos de física diseñada para agudizar tu mente."
+        "tagline": "Motor de acertijos diarios y juego móvil orquestado por IA",
+        "desc": "Un juego de pistas y deducción en 5 letras impulsado por agentes de IA, un CMS de escritorio en Go y despliegues efímeros en Firestore.",
+        "details": "Fiz-Day-Lee es un juego diario de palabras en 5 letras. Evolucionando desde un cuestionario manual hacia una plataforma orquestada por IA, combina un esquema JSON declarativo, un CMS nativo en Go y un flujo autónomo de IA que genera y publica un mes de acertijos en 30 segundos."
       }
     }
   }

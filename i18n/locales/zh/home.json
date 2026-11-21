@@ -33,7 +33,7 @@
         "desc": "一款体验原生的 Chrome 扩展，在 YouTube 播放器内直接加入图钉图标，并根除诱发刷视频的干扰元素。"
       },
       "phys-daily": {
-        "desc": "游戏化的物理挑战——高难度、实时答题对决。"
+        "desc": "基于 AI Agent 自动化内容管线与即时 Firestore 规则部署的每日 5 字母解谜手游。"
       }
     }
   },
@@ -98,9 +98,9 @@
         "details": "Turai Blog 用一款干净、专用的编辑器取代了通过终端创建博客文章的繁琐流程。管理文章、预览内容、添加封面图——全部在 Tauri 与 React 驱动的快速本地环境中完成。"
       },
       "phys-daily": {
-        "tagline": "物理擂台",
-        "desc": "游戏化的物理挑战——高难度、实时答题对决。",
-        "details": "PhysDaily 是一款旨在锻炼思维的物理挑战应用。"
+        "tagline": "AI 驱动的每日单词解谜与手游引擎",
+        "desc": "一款每日 5 字母线索猜词游戏，由自主 AI Agent 内容管线、Go 桌面 CMS 与零信任即时 Firestore 部署驱动。",
+        "details": "Fiz-Day-Lee 是一款每日 5 字母解谜游戏。从传统题库演进为 AI 驱动平台，它结合了声明式 JSON Schema、原生 Go 桌面客户端与全自动 AI Agent 工作流，在 30 秒内完成整月谜题生成与上线。"
       }
     }
   }

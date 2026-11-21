@@ -33,7 +33,7 @@
         "desc": "A native-feeling Chrome extension that adds a pin icon directly inside the YouTube player and eradicates doom-scrolling distractions."
       },
       "phys-daily": {
-        "desc": "Gamified physics challenges — high-stakes, real-time problem sets."
+        "desc": "An AI-orchestrated daily 5-letter word puzzle mobile game with automated CMS pipeline and ephemeral Firestore deployment."
       }
     }
   },
@@ -98,9 +98,9 @@
         "details": "Turai Blog replaces the friction of creating blog posts through the terminal with a clean, purpose-built editor. Manage posts, preview content, and attach cover images — all in a fast, local environment powered by Tauri and React."
       },
       "phys-daily": {
-        "tagline": "The Physics Bowl",
-        "desc": "Gamified physics challenges — high-stakes, real-time problem sets.",
-        "details": "PhysDaily is a physics challenge app designed to sharpen your mind."
+        "tagline": "AI-Orchestrated Daily Word Puzzle & Mobile Game",
+        "desc": "A daily 5-letter clue and word puzzle game powered by an autonomous AI agent content pipeline, Go desktop CMS, and zero-trust Firestore deployment.",
+        "details": "Fiz-Day-Lee is a daily 5-letter word puzzle game. Evolving from a manual quiz into an AI-orchestrated platform, it leverages a declarative JSON schema, a native Go desktop GUI, and an autonomous AI agent workflow that generates and deploys a month of puzzles in 30 seconds."
       }
     }
   }
