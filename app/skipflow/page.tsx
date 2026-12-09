@@ -163,7 +163,7 @@ export default function SkipFlowLanding() {
           </div>
         </section>
 
-        <section className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-14">
+        <section className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-14 border-b-2 border-black">
           <div className="flex flex-col gap-5">
             <h2 className="text-2xl font-serif font-bold uppercase border-b-2 border-black pb-3">
               {c.whyTitle}
@@ -185,6 +185,15 @@ export default function SkipFlowLanding() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        <section className="max-w-6xl mx-auto px-6 py-14">
+          <div className="border-2 border-black w-full overflow-hidden bg-[#0E1013]">
+            <ZoomableImage
+              src="/img/skipflow/features.png"
+              alt="SkipFlow custom seek intervals and keybindings"
+            />
           </div>
         </section>
       </main>
