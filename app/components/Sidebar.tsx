@@ -17,6 +17,7 @@ import {
   Calendar,
   MousePointer,
   BookOpen,
+  FastForward,
 } from "lucide-react";
 import siteData from "../data/site.json";
 import { useI18n } from "@/i18n/context";
@@ -126,6 +127,7 @@ export default function Sidebar() {
     { label: "MyProPad", href: "/mypropad", icon: MousePointer },
     { label: "Kanade", href: "/kanade", icon: Sparkles },
     { label: "Pin-Tube", href: "/pin-tube", icon: Pin },
+    { label: "SkipFlow", href: "/skipflow", icon: FastForward },
     { label: "PhysDaily", href: "/phys-daily", icon: Zap },
   ];
 
