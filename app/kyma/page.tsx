@@ -46,7 +46,7 @@ const COPY: Record<
     statusTag: "Test Deployment Stage · Closed Testing",
     stageBadge: "Google Play Closed Testing",
     title: "KYMA",
-    subtitle: "Every line sings — a tactile falling-block arcade game.",
+    subtitle: "Every line sings. A tactile falling-block arcade game.",
     desc: "Stack glossy squircle blocks, chain multi-line clears, and climb through endless 5-level phase shifts powered by real-time procedural Web Audio synthesis.",
     metrics: [
       { label: "Stage", value: "Test Deployment" },
@@ -60,7 +60,7 @@ const COPY: Record<
     overviewBody1:
       "KYMA pairs classic endless line-clearing arcade mechanics with a live procedural synthesizer. Every move, rotation, hard drop, and line clear generates real-time FM and filtered-noise audio with zero external sound files.",
     overviewBody2:
-      "Every 5 levels unlocks a new visual palette and deterministic Phase Modifier—shifting gravity curves, lock delays, and scoring bonuses as you climb from Drift to Zenith.",
+      "Every 5 levels unlocks a new visual palette and deterministic Phase Modifier, shifting gravity curves, lock delays, and scoring bonuses as you climb from Drift to Zenith.",
     featuresTitle: "Core Mechanics & Tech",
     bullets: [
       "6 Endless Phase Tiers: Drift, Pulse, Resonance, Prism, Solaris, and Zenith.",
@@ -111,7 +111,7 @@ const COPY: Record<
     statusTag: "Etapa de Despliegue de Prueba · Closed Testing",
     stageBadge: "Prueba Cerrada en Google Play",
     title: "KYMA",
-    subtitle: "Cada línea canta — un arcade táctil de bloques.",
+    subtitle: "Cada línea canta. Un arcade táctil de bloques.",
     desc: "Apila bloques brillantes, encadena limpiezas múltiples y asciende por fases cada 5 niveles con síntesis procedural Web Audio en tiempo real.",
     metrics: [
       { label: "Estado", value: "Despliegue de Prueba" },
@@ -152,7 +152,7 @@ const COPY: Record<
     statusTag: "Phase de Déploiement Test · Closed Testing",
     stageBadge: "Test Fermé Google Play",
     title: "KYMA",
-    subtitle: "Chaque ligne chante — jeu d'arcade tactile.",
+    subtitle: "Chaque ligne chante. Jeu d'arcade tactile.",
     desc: "Empilez des blocs brillants, enchaînez les lignes et progressez à travers des phases évolutives propulsées par la synthèse Web Audio en temps réel.",
     metrics: [
       { label: "Phase", value: "Déploiement Test" },
@@ -193,7 +193,7 @@ const COPY: Record<
     statusTag: "测试部署阶段 · 封闭测试 (Closed Testing)",
     stageBadge: "Google Play 封闭测试",
     title: "KYMA",
-    subtitle: "每一行都在歌唱 — 触感十足的方块街机游戏。",
+    subtitle: "每一行都在歌唱，触感十足的方块街机游戏。",
     desc: "堆叠光泽方块、连续消行，并在实时程序化 Web Audio 合成音效的驱动下，穿越每 5 级一次的阶段视觉蜕变。",
     metrics: [
       { label: "当前阶段", value: "测试部署中" },
@@ -207,7 +207,7 @@ const COPY: Record<
     overviewBody1:
       "KYMA 将经典无尽消行玩法与实时程序化合成器相结合。每次移动、旋转、硬降与消行都由 FM 合成与滤波噪声实时生成，零外部音频文件。",
     overviewBody2:
-      "每提升 5 级都会解锁全新的视觉主题与阶段机制修正——从 Drift 一路攀升至 Zenith。",
+      "每提升 5 级都会解锁全新的视觉主题与阶段机制修正，从 Drift 一路攀升至 Zenith。",
     featuresTitle: "核心玩法与技术",
     bullets: [
       "6 大无尽阶段主题：Drift、Pulse、Resonance、Prism、Solaris 与 Zenith。",
@@ -268,15 +268,12 @@ export default function KymaProfilePage() {
             <span>{c.statusTag}</span>
           </div>
 
-          <div className="border-2 border-black p-2 bg-[#070b14] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-            <Image
-              src="/img/kyma/icon.png"
-              alt="KYMA App Icon"
-              width={88}
-              height={88}
-              className="block"
-            />
-          </div>
+          <Image
+            src="/img/kyma/icon.png"
+            alt="KYMA App Icon"
+            width={88}
+            height={88}
+          />
 
           <h1 className="text-5xl md:text-7xl font-serif font-black tracking-tight m-0">
             {c.title}
