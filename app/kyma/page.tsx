@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ZoomableImage from "../components/ZoomableImage";
@@ -39,6 +40,7 @@ const COPY: Record<
     gallerySubtitle: string;
     testingTitle: string;
     testingBody: string;
+    privacyLink: string;
     screens: { src: string; label: string; alt: string }[];
   }
 > = {
@@ -74,6 +76,7 @@ const COPY: Record<
     testingTitle: "Currently in Test Deployment Stage (Closed Testing)",
     testingBody:
       "KYMA is actively undergoing closed testing on Google Play to validate frame pacing, touch controls, and audio latency across Android devices ahead of public release.",
+    privacyLink: "Privacy Policy",
     screens: [
       {
         src: "/img/kyma/01_drift.png",
@@ -139,6 +142,7 @@ const COPY: Record<
     testingTitle: "Actualmente en Etapa de Despliegue de Prueba (Closed Testing)",
     testingBody:
       "KYMA se encuentra en pruebas cerradas en Google Play para validar rendimiento, controles táctiles y latencia de audio en dispositivos Android antes del lanzamiento público.",
+    privacyLink: "Política de Privacidad",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Nv 1–4 · Drift", alt: "KYMA Drift" },
       { src: "/img/kyma/02_pulse.png", label: "Nv 5–9 · Pulse", alt: "KYMA Pulse" },
@@ -180,6 +184,7 @@ const COPY: Record<
     testingTitle: "Actuellement en Phase de Déploiement Test (Closed Testing)",
     testingBody:
       "KYMA est actuellement en test fermé sur Google Play afin de valider la fluidité, les contrôles tactiles et la latence audio sur Android avant la sortie publique.",
+    privacyLink: "Politique de Confidentialité",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Niv 1–4 · Drift", alt: "KYMA Drift" },
       { src: "/img/kyma/02_pulse.png", label: "Niv 5–9 · Pulse", alt: "KYMA Pulse" },
@@ -220,6 +225,7 @@ const COPY: Record<
     testingTitle: "当前处于测试部署阶段（封闭测试）",
     testingBody:
       "KYMA 目前正在 Google Play 进行封闭测试，以在公开发布前验证不同 Android 设备上的帧率稳定性、触控手感与音频延迟。",
+    privacyLink: "隐私政策",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Lv 1–4 · Drift", alt: "KYMA Drift" },
       { src: "/img/kyma/02_pulse.png", label: "Lv 5–9 · Pulse", alt: "KYMA Pulse" },
@@ -430,6 +436,14 @@ export default function KymaProfilePage() {
               <p className="text-sm md:text-base text-neutral-800 leading-relaxed m-0">
                 {c.testingBody}
               </p>
+              <div className="pt-2">
+                <Link
+                  href="/kyma/privacy"
+                  className="inline-block border-2 border-black bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
+                >
+                  {c.privacyLink}
+                </Link>
+              </div>
             </div>
           </div>
         </section>
