@@ -18,6 +18,7 @@ import {
   MousePointer,
   BookOpen,
   FastForward,
+  Waves,
 } from "lucide-react";
 import siteData from "../data/site.json";
 import { useI18n } from "@/i18n/context";
@@ -128,6 +129,7 @@ export default function Sidebar() {
     { label: "Kanade", href: "/kanade", icon: Sparkles },
     { label: "Pin-Tube", href: "/pin-tube", icon: Pin },
     { label: "SkipFlow", href: "/skipflow", icon: FastForward },
+    { label: "KYMA", href: "/kyma", icon: Waves },
     { label: "PhysDaily", href: "/phys-daily", icon: Zap },
   ];
 

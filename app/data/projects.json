@@ -1,5 +1,46 @@
 [
     {
+        "id": "kyma",
+        "title": "KYMA",
+        "tagline": "Every Line Sings — Tactile Falling-Block Arcade Game",
+        "description": "A refined falling-block arcade game with 100% procedural Web Audio synthesis, 6 endless 5-level phase modifiers, and native Android haptics.",
+        "year": 2026,
+        "role": "Creator / Lead Developer",
+        "status": "in-review",
+        "stats": "Test Deployment · Closed Testing",
+        "liveUrl": "/kyma",
+        "repoUrl": null,
+        "achievements": [
+            "100% procedural Web Audio API sound engine using FM synthesis and filtered noise transients",
+            "6 endless 5-level phase tiers (Drift, Pulse, Resonance, Prism, Solaris, Zenith) with dynamic palettes",
+            "2×2 block shatter VFX, additive light streaks, and canvas score popups",
+            "Wrapped with Capacitor 7 for Android with native haptic feedback and score sharing",
+            "Currently in Google Play test deployment stage (Closed Testing)"
+        ],
+        "technologies": [
+            "JavaScript",
+            "HTML5 Canvas",
+            "Web Audio API",
+            "Capacitor 7",
+            "Android"
+        ],
+        "details": "KYMA is a tactile falling-block arcade game currently in the test deployment stage (Google Play Closed Testing). Every move, rotation, and line clear is synthesized in real time via the Web Audio API with zero external audio files, paired with 5-level phase shifts and haptic feedback.",
+        "gallery": [
+            {
+                "src": "/img/kyma/01_drift.png",
+                "alt": "KYMA Drift Phase"
+            },
+            {
+                "src": "/img/kyma/02_pulse.png",
+                "alt": "KYMA Pulse Phase"
+            },
+            {
+                "src": "/img/kyma/07_zenith.png",
+                "alt": "KYMA Zenith Phase"
+            }
+        ]
+    },
+    {
         "id": "kiroku",
         "title": "Kiroku",
         "tagline": "Minimalist Living Library & Distraction-Free Workspace",
