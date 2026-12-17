@@ -40,19 +40,23 @@ const COPY: Record<
     gallerySubtitle: string;
     testingTitle: string;
     testingBody: string;
+    optInLabel: string;
+    playStoreLabel: string;
+    studentNoteTitle: string;
+    studentNoteBody: string;
     privacyLink: string;
     screens: { src: string; label: string; alt: string }[];
   }
 > = {
   en: {
-    statusTag: "Test Deployment Stage · Closed Testing",
-    stageBadge: "Google Play Closed Testing",
+    statusTag: "Closed Beta · Test Release",
+    stageBadge: "Google Play Closed Beta",
     title: "KYMA",
     subtitle: "Every line sings. A tactile falling-block arcade game.",
     desc: "Stack glossy squircle blocks, chain multi-line clears, and climb through endless 5-level phase shifts powered by real-time procedural Web Audio synthesis.",
     metrics: [
-      { label: "Stage", value: "Test Deployment" },
-      { label: "Release Track", value: "Closed Testing" },
+      { label: "Stage", value: "Closed Beta" },
+      { label: "Release Track", value: "Test Release" },
       { label: "Platform", value: "Android (Capacitor)" },
       { label: "Audio Engine", value: "Web Audio API" },
     ],
@@ -73,9 +77,14 @@ const COPY: Record<
     galleryTitle: "Phase Progression Showcase",
     gallerySubtitle:
       "Each 5-level milestone transforms the board palette, side glows, and active scoring rules.",
-    testingTitle: "Currently in Test Deployment Stage (Closed Testing)",
+    testingTitle: "Early Test Release — Join the Closed Beta",
     testingBody:
-      "KYMA is actively undergoing closed testing on Google Play to validate frame pacing, touch controls, and audio latency across Android devices ahead of public release.",
+      "This is an early test release before our main xforbes.game title. Play around, test frame pacing and audio latency across Android devices, and share your honest feedback to help us improve.",
+    optInLabel: "1. Opt in on Web →",
+    playStoreLabel: "2. Get on Google Play ↗",
+    studentNoteTitle: "Students & Aspiring Devs (Optional)",
+    studentNoteBody:
+      "Open to everyone — and if you're a student, it's a great way to build hands-on QA experience to add to your resume.",
     privacyLink: "Privacy Policy",
     screens: [
       {
@@ -139,9 +148,14 @@ const COPY: Record<
     galleryTitle: "Galería de Fases",
     gallerySubtitle:
       "Cada hito de 5 niveles transforma la paleta del tablero y las reglas de puntuación.",
-    testingTitle: "Actualmente en Etapa de Despliegue de Prueba (Closed Testing)",
+    testingTitle: "Lanzamiento de Prueba Temprano — Beta Cerrada",
     testingBody:
-      "KYMA se encuentra en pruebas cerradas en Google Play para validar rendimiento, controles táctiles y latencia de audio en dispositivos Android antes del lanzamiento público.",
+      "Esta es una versión de prueba temprana antes de nuestro título principal xforbes.game. Prueba las funciones en Android y comparte tus comentarios para ayudarnos a mejorar.",
+    optInLabel: "1. Registrarse en la Web →",
+    playStoreLabel: "2. Obtener en Google Play ↗",
+    studentNoteTitle: "Estudiantes y Devs (Opcional)",
+    studentNoteBody:
+      "Abierto a todos; si eres estudiante, es una excelente forma de ganar experiencia práctica en QA para tu currículum.",
     privacyLink: "Política de Privacidad",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Nv 1–4 · Drift", alt: "KYMA Drift" },
@@ -181,9 +195,14 @@ const COPY: Record<
     galleryTitle: "Aperçu des Phases",
     gallerySubtitle:
       "Chaque palier de 5 niveaux transforme les couleurs du plateau et les bonus.",
-    testingTitle: "Actuellement en Phase de Déploiement Test (Closed Testing)",
+    testingTitle: "Version de Test Anticipée — Bêta Fermée",
     testingBody:
-      "KYMA est actuellement en test fermé sur Google Play afin de valider la fluidité, les contrôles tactiles et la latence audio sur Android avant la sortie publique.",
+      "Il s'agit d'une version de test anticipée avant notre titre principal xforbes.game. Testez les fonctionnalités sur Android et partagez vos retours pour nous aider à l'améliorer.",
+    optInLabel: "1. S'inscrire sur le Web →",
+    playStoreLabel: "2. Télécharger sur Google Play ↗",
+    studentNoteTitle: "Étudiants & Devs (Optionnel)",
+    studentNoteBody:
+      "Ouvert à tous — et si vous êtes étudiant, c'est un excellent moyen d'acquérir une expérience pratique en QA pour votre CV.",
     privacyLink: "Politique de Confidentialité",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Niv 1–4 · Drift", alt: "KYMA Drift" },
@@ -222,9 +241,14 @@ const COPY: Record<
     ],
     galleryTitle: "阶段视觉展示",
     gallerySubtitle: "每 5 级里程碑都会重塑棋盘配色、侧边光效与得分规则。",
-    testingTitle: "当前处于测试部署阶段（封闭测试）",
+    testingTitle: "早期测试版 — 加入封闭测试 (Closed Beta)",
     testingBody:
-      "KYMA 目前正在 Google Play 进行封闭测试，以在公开发布前验证不同 Android 设备上的帧率稳定性、触控手感与音频延迟。",
+      "这是我们主游戏 xforbes.game 发布前的早期测试版本。欢迎在 Android 设备上体验各项功能并反馈建议，帮助我们不断完善。",
+    optInLabel: "1. 网页端加入测试 →",
+    playStoreLabel: "2. 前往 Google Play 下载 ↗",
+    studentNoteTitle: "学生与准开发者（可选）",
+    studentNoteBody:
+      "面向所有人开放——如果你是在校学生，这也是积累实战 QA 测试经验并写入简历的好机会。",
     privacyLink: "隐私政策",
     screens: [
       { src: "/img/kyma/01_drift.png", label: "Lv 1–4 · Drift", alt: "KYMA Drift" },
@@ -292,6 +316,26 @@ export default function KymaProfilePage() {
           <p className="text-base md:text-lg max-w-2xl mx-auto leading-relaxed text-neutral-700 m-0">
             {c.desc}
           </p>
+
+          {/* Closed Beta Action Links */}
+          <div className="flex flex-wrap items-center justify-center gap-3 mt-1">
+            <a
+              href="https://play.google.com/apps/testing/com.xforbs.kyma"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-2 border-black bg-black text-white px-5 py-2.5 text-xs font-mono font-bold uppercase tracking-wider shadow-[4px_4px_0px_0px_rgba(0,0,0,0.25)] hover:bg-neutral-800 transition-colors"
+            >
+              {c.optInLabel}
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.xforbs.kyma"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-2 border-black bg-white text-black px-5 py-2.5 text-xs font-mono font-bold uppercase tracking-wider shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-black hover:text-white transition-colors"
+            >
+              {c.playStoreLabel}
+            </a>
+          </div>
 
           {/* Quick Metrics */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl mt-2 text-left">
@@ -436,7 +480,33 @@ export default function KymaProfilePage() {
               <p className="text-sm md:text-base text-neutral-800 leading-relaxed m-0">
                 {c.testingBody}
               </p>
-              <div className="pt-2">
+
+              <div className="border-l-4 border-black bg-white/80 px-3.5 py-2.5 mt-1">
+                <div className="font-mono text-xs font-bold uppercase tracking-wider text-black">
+                  {c.studentNoteTitle}
+                </div>
+                <p className="text-xs md:text-sm text-neutral-700 leading-relaxed m-0 mt-0.5">
+                  {c.studentNoteBody}
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href="https://play.google.com/apps/testing/com.xforbs.kyma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block border-2 border-black bg-black text-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-neutral-800 transition-colors"
+                >
+                  {c.optInLabel}
+                </a>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.xforbs.kyma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block border-2 border-black bg-white text-black px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
+                >
+                  {c.playStoreLabel}
+                </a>
                 <Link
                   href="/kyma/privacy"
                   className="inline-block border-2 border-black bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"

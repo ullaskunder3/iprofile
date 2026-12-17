@@ -7,15 +7,16 @@
         "year": 2026,
         "role": "Creator / Lead Developer",
         "status": "in-review",
-        "stats": "Test Deployment · Closed Testing",
+        "stats": "Closed Beta · Test Release",
         "liveUrl": "/kyma",
+        "optInUrl": "https://play.google.com/apps/testing/com.xforbs.kyma",
         "repoUrl": null,
         "achievements": [
             "100% procedural Web Audio API sound engine using FM synthesis and filtered noise transients",
             "6 endless 5-level phase tiers (Drift, Pulse, Resonance, Prism, Solaris, Zenith) with dynamic palettes",
             "2×2 block shatter VFX, additive light streaks, and canvas score popups",
             "Wrapped with Capacitor 7 for Android with native haptic feedback and score sharing",
-            "Currently in Google Play test deployment stage (Closed Testing)"
+            "Early test release in Google Play Closed Beta ahead of the main xforbes.game title"
         ],
         "technologies": [
             "JavaScript",
@@ -24,8 +25,12 @@
             "Capacitor 7",
             "Android"
         ],
-        "details": "KYMA is a tactile falling-block arcade game currently in the test deployment stage (Google Play Closed Testing). Every move, rotation, and line clear is synthesized in real time via the Web Audio API with zero external audio files, paired with 5-level phase shifts and haptic feedback.",
+        "details": "An early test release before our main title — currently in Google Play Closed Beta. Every move, rotation, and line clear is synthesized in real time via the Web Audio API with zero external audio files, paired with 5-level phase shifts and haptic feedback.",
         "gallery": [
+            {
+                "src": "/img/kyma/01_overview_landscape.png",
+                "alt": "KYMA Overview Landscape"
+            },
             {
                 "src": "/img/kyma/01_drift.png",
                 "alt": "KYMA Drift Phase"
@@ -86,7 +91,8 @@
         "role": "Creator / Lead Developer",
         "status": "live",
         "liveUrl": "/mypropad",
-        "repoUrl": "https://github.com/ullaskunder3/mypropad",
+        "repoUrl": null,
+        "repoStatus": "Private · Security Hardening",
         "achievements": [
             "120Hz Motion Engine with non-blocking WebSocket movement coalescing for lag-free cursor tracking",
             "Instant pairing via scannable QR code — zero mobile apps or user accounts required",

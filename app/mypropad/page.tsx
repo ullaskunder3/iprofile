@@ -20,7 +20,7 @@ export default function MyProPadLanding() {
         <section className="max-w-5xl mx-auto px-6 flex flex-col items-center text-center gap-8 pb-16 border-b-2 border-black">
           <div className="border-2 border-black px-4 py-1 text-sm font-bold uppercase tracking-widest bg-black text-white flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            AppImage v1.0.3 Live for Linux
+            AppImage v1.0.5 Live for Linux
           </div>
 
           <div className="w-24 h-24 flex items-center justify-center border-2 border-black p-2 bg-gray-50">
@@ -45,21 +45,22 @@ export default function MyProPadLanding() {
 
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <a
-              href="https://github.com/ullaskunder3/mypropad/releases/download/v1.0.3/MyProPad-x86_64.AppImage"
+              href="https://github.com/ullaskunder3/mypropad/releases/download/v1.0.5/MyProPad_v1.0.5_linux_amd64.AppImage"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block border-2 border-black px-8 py-4 text-lg font-bold uppercase tracking-wider bg-black text-white hover:bg-gray-800 transition-colors duration-200"
             >
-              Download AppImage (v1.0.3)
+              Download AppImage (v1.0.5)
             </a>
-            <a
-              href="https://github.com/ullaskunder3/mypropad"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block border-2 border-black px-8 py-4 text-lg font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors duration-200"
+            <span
+              className="inline-flex items-center gap-2 border-2 border-black px-6 py-4 text-sm font-mono font-bold uppercase tracking-wider bg-neutral-100 text-neutral-800 cursor-default"
             >
-              GitHub Repository
-            </a>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              Private Repo · Security Hardening
+            </span>
           </div>
         </section>
 
@@ -157,7 +158,7 @@ export default function MyProPadLanding() {
                 AppImage Packaging
               </h2>
               <p className="text-lg leading-relaxed">
-                Packaged into a single self-contained Linux AppImage file (v1.0.3) for plug-and-play execution across Ubuntu, Debian, Fedora, Arch, and all major Linux distributions.
+                Packaged into a single self-contained Linux AppImage file (v1.0.5) for plug-and-play execution across Ubuntu, Debian, Fedora, Arch, and all major Linux distributions.
               </p>
             </div>
           </div>

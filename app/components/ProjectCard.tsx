@@ -12,7 +12,9 @@ interface ProjectCardProps {
   role: string;
   status: "live" | "coming-soon" | "in-review";
   liveUrl: string | null;
+  optInUrl?: string;
   repoUrl: string | null;
+  repoStatus?: string;
   achievements: string[];
   technologies: string[];
   details: string;
@@ -40,7 +42,9 @@ export default function ProjectCard({
   role,
   status,
   liveUrl,
+  optInUrl,
   repoUrl,
+  repoStatus,
   technologies,
   details,
   index,
@@ -218,6 +222,18 @@ export default function ProjectCard({
             {labels.sourceCode}
           </a>
         )}
+        {!repoUrl && repoStatus && (
+          <span
+            className="btn-outline"
+            style={{ cursor: "default", opacity: 0.75, padding: "0.5rem 1.25rem", fontSize: "var(--text-xs)", justifyContent: "center" }}
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            {repoStatus}
+          </span>
+        )}
         {(status === "coming-soon" || status === "in-review") && liveUrl && (
           <Link
             href={liveUrl}
@@ -230,6 +246,17 @@ export default function ProjectCard({
             </svg>
             {labels.sneakPeek}
           </Link>
+        )}
+        {optInUrl && (
+          <a
+            href={optInUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-outline"
+            style={{ padding: "0.5rem 1.25rem", fontSize: "var(--text-xs)", minWidth: "160px", justifyContent: "center" }}
+          >
+            Opt in on Web →
+          </a>
         )}
         {(status === "coming-soon" || status === "in-review") && !liveUrl && (
           <span

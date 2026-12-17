@@ -30,7 +30,6 @@ export default function Footer({
     <footer
       className="animate-in delay-700"
       style={{
-        borderTop: "1px solid var(--border)",
         padding: "var(--space-2xl) var(--space-xl)",
         display: "flex",
         flexDirection: "column",

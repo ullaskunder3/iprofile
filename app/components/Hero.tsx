@@ -21,7 +21,7 @@ const journals = [
   },
 ];
 
-const FEATURED_PROJECTS = ["mypropad", "kanade", "pin-tube", "phys-daily"];
+const FEATURED_PROJECTS = ["kyma", "pin-tube", "mypropad", "kanade"];
 
 export default function Hero() {
   const { t: contextT } = useI18n();
@@ -42,9 +42,9 @@ export default function Hero() {
       {/* ═══ HERO ═══ */}
       <section
         id="hero"
-        className="relative w-full min-h-[90vh] flex flex-col pt-32 pb-16 px-6 md:px-12 max-w-7xl mx-auto z-10"
+        className="relative w-full min-h-[78vh] flex flex-col pt-24 md:pt-28 pb-12 px-6 md:px-12 max-w-7xl mx-auto z-10"
       >
-        <div className="w-full flex items-center gap-4 mb-16">
+        <div className="w-full flex items-center gap-4 mb-8 md:mb-10">
           <div className="h-1 w-full bg-black" />
           <div className="w-4 h-4 border-2 border-black flex-shrink-0" />
         </div>
@@ -53,7 +53,7 @@ export default function Hero() {
           {/* Featured badge */}
           <a
             href="/pin-tube"
-            className="group inline-flex items-center gap-3 mb-10 self-start"
+            className="group inline-flex items-center gap-3 mb-6 md:mb-8 self-start"
             style={{ textDecoration: "none" }}
           >
             <span className="flex items-center gap-2 bg-black text-white font-mono text-xs tracking-widest uppercase px-3 py-1.5">
@@ -68,7 +68,7 @@ export default function Hero() {
           </a>
 
           {/* Oversized heading */}
-          <h1 className="font-display leading-[0.85] tracking-tighter uppercase mb-12 w-full">
+          <h1 className="font-display leading-[0.85] tracking-tighter uppercase mb-8 md:mb-10 w-full">
             <div className="text-[clamp(2rem,6.5vw,5rem)] mb-2 md:mb-4">{t("hero.titleLine1")}</div>
             <div className="text-[clamp(2.5rem,11vw,9rem)]">{t("hero.titleLine2")}</div>
             {t("hero.titleLine3") ? (
@@ -76,23 +76,28 @@ export default function Hero() {
             ) : null}
           </h1>
 
-          <div className="grid grid-cols-1 md:grid-cols-[1fr_1.618fr] gap-12 border-t-2 border-black pt-8">
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_1.618fr] gap-8 md:gap-12 border-t-2 border-black pt-6 md:pt-8">
             <div className="flex items-start">
               <span className="font-mono text-sm uppercase tracking-widest border border-black px-2 py-1">
                 {t("hero.badge")}
               </span>
             </div>
-            <div className="flex flex-col items-start gap-10">
+            <div className="flex flex-col items-start gap-6 md:gap-8">
               <p className="text-xl md:text-2xl leading-relaxed max-w-2xl font-serif text-pretty">
                 {t("hero.description")}
               </p>
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-6 w-full sm:w-auto">
-                <Link href="#projects" className="btn-primary w-full sm:w-[240px] text-center justify-center">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-5 w-full sm:w-auto">
+                <Link href="#projects" className="btn-primary w-full sm:w-[220px] text-center justify-center">
                   {t("hero.exploreBtn")}
                 </Link>
-                <Link href="https://github.com/ullaskunder3" className="btn-outline w-full sm:w-[240px] text-center justify-center">
-                  {t("hero.githubBtn")}
-                </Link>
+                <a
+                  href="https://cal.com/ullaskunder"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline w-full sm:w-[220px] text-center justify-center"
+                >
+                  {t("common.actions.bookCall")} →
+                </a>
               </div>
             </div>
           </div>
@@ -100,7 +105,7 @@ export default function Hero() {
       </section>
 
       {/* ═══ STATS ═══ */}
-      <section className="w-full bg-black text-white py-16 px-6 md:px-12 relative overflow-hidden">
+      <section className="w-full bg-black text-white py-10 md:py-12 px-6 md:px-12 relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-5 pointer-events-none"
           style={{
@@ -112,24 +117,24 @@ export default function Hero() {
           <div className="flex flex-col gap-1 pr-8 md:pr-12 pb-8 md:pb-0">
             <span className="font-mono text-xs tracking-widest uppercase text-gray-400">{t("stats.installsLabel")}</span>
             <span className="font-display text-[clamp(4rem,6vw,5.5rem)] tracking-tighter leading-none mt-2">132</span>
-            <span className="font-mono text-xs tracking-widest text-gray-600 mt-2">{t("stats.installsSub")}</span>
+            <span className="font-mono text-xs tracking-widest text-gray-300 mt-2">{t("stats.installsSub")}</span>
           </div>
           <div className="flex flex-col gap-1 px-8 md:px-12 border-t-2 md:border-t-0 md:border-l-2 border-white border-opacity-20 py-8 md:py-0">
             <span className="font-mono text-xs tracking-widest uppercase text-gray-400">{t("stats.activeLabel")}</span>
             <span className="font-display text-[clamp(4rem,6vw,5.5rem)] tracking-tighter leading-none mt-2">29</span>
-            <span className="font-mono text-xs tracking-widest text-gray-600 mt-2">{t("stats.activeSub")}</span>
+            <span className="font-mono text-xs tracking-widest text-gray-300 mt-2">{t("stats.activeSub")}</span>
           </div>
           <div className="flex flex-col gap-1 pl-8 md:pl-12 border-t-2 md:border-t-0 md:border-l-2 border-white border-opacity-20 pt-8 md:pt-0">
             <span className="font-mono text-xs tracking-widest uppercase text-gray-400">{t("stats.newLabel")}</span>
             <span className="font-display text-[clamp(4rem,6vw,5.5rem)] tracking-tighter leading-none mt-2">44</span>
-            <span className="font-mono text-xs tracking-widest text-gray-600 mt-2">{t("stats.newSub")}</span>
+            <span className="font-mono text-xs tracking-widest text-gray-300 mt-2">{t("stats.newSub")}</span>
           </div>
         </div>
       </section>
 
       {/* ═══ SELECTED WORKS ═══ */}
-      <section id="projects" className="w-full py-32 px-6 md:px-12 max-w-7xl mx-auto bg-white">
-        <div className="w-full border-t-4 border-black mb-16 pt-4 flex justify-between items-end">
+      <section id="projects" className="w-full py-20 md:py-24 px-6 md:px-12 max-w-7xl mx-auto bg-white">
+        <div className="w-full border-t-4 border-black mb-10 md:mb-12 pt-4 flex justify-between items-end">
           <h2 className="font-display text-5xl md:text-7xl tracking-tighter uppercase">
             {t("works.heading")}
           </h2>
@@ -153,16 +158,17 @@ export default function Hero() {
                 href={`/${project.id}`}
                 className="grid grid-cols-1 lg:grid-cols-12 gap-0 lg:gap-12 items-stretch group cursor-pointer"
               >
-                <div className="lg:col-span-8 border-2 border-black p-2 bg-white transition-colors duration-100 group-hover:bg-black overflow-hidden relative aspect-[4/3] md:aspect-video mb-4 lg:mb-0">
+                <div className="lg:col-span-8 w-full min-w-0 border-2 border-black p-2 bg-white transition-colors duration-100 group-hover:bg-black overflow-hidden relative aspect-[4/3] md:aspect-video mb-4 lg:mb-0">
                   <Image
                     src={project.gallery?.[0]?.src ?? "/img/placeholder.png"}
                     alt={`${project.title} Preview`}
                     fill
+                    priority={index === 0}
                     className="object-cover grayscale transition-all duration-300 group-hover:scale-105 group-hover:grayscale-0"
                   />
                 </div>
 
-                <div className="lg:col-span-4 flex flex-col justify-between border-2 border-black p-8 transition-colors duration-100 group-hover:bg-black group-hover:text-white">
+                <div className="lg:col-span-4 min-w-0 flex flex-col justify-between border-2 border-black p-6 xl:p-8 overflow-hidden transition-colors duration-100 group-hover:bg-black group-hover:text-white">
                   <div>
                     <div className="flex flex-wrap items-center gap-2 mb-8">
                       <span className="font-mono text-xs tracking-widest uppercase border border-current px-2 py-1 inline-block">
@@ -174,7 +180,7 @@ export default function Hero() {
                         </span>
                       )}
                     </div>
-                    <h3 className="font-display text-4xl md:text-5xl tracking-tighter uppercase mt-4 mb-6">
+                    <h3 className="font-display text-3xl sm:text-4xl xl:text-5xl tracking-tighter uppercase mt-4 mb-6 break-words">
                       {project.title}
                     </h3>
                     <p className="font-serif text-lg leading-relaxed line-clamp-3">
@@ -194,9 +200,9 @@ export default function Hero() {
       </section>
 
       {/* ═══ JOURNAL ═══ */}
-      <section id="journal" className="w-full py-32 px-6 md:px-12 bg-white border-t-8 border-black">
+      <section id="journal" className="w-full py-20 px-6 md:px-12 bg-white border-t-8 border-black">
         <div className="max-w-7xl mx-auto">
-          <div className="w-full border-b-2 border-black pb-4 mb-16 flex justify-between items-end">
+          <div className="w-full border-b-2 border-black pb-4 mb-10 flex justify-between items-end">
             <h2 className="font-display text-5xl tracking-tighter uppercase">{t("journal.heading")}</h2>
             <a
               href="https://ullaskunder.com"
@@ -228,7 +234,7 @@ export default function Hero() {
                 <Link
                   key={i}
                   href={journal.url}
-                  className="group flex flex-col md:flex-row gap-8 md:gap-16 items-start md:items-center py-12 border-b-2 border-black hover:bg-black hover:text-white transition-colors duration-100 px-4 md:px-8 -mx-4 md:-mx-8"
+                  className="group flex flex-col md:flex-row gap-6 md:gap-12 items-start md:items-center py-8 border-b-2 border-black hover:bg-black hover:text-white transition-colors duration-100 px-4 md:px-8 -mx-4 md:-mx-8"
                 >
                   <div className="font-mono text-sm tracking-widest uppercase w-48 shrink-0">
                     {displayDate}
