@@ -65,7 +65,14 @@ export default function KomaPrivacyPolicy() {
       <h2>5. Contact</h2>
       <p>
         If you have questions about this Privacy Policy or KOMA&apos;s release,
-        you can reach us via{" "}
+        you can email us at{" "}
+        <a
+          href="mailto:hello@xforbes.com"
+          className="underline font-semibold"
+        >
+          hello@xforbes.com
+        </a>{" "}
+        or reach us via{" "}
         <a
           href="https://www.xforbes.com"
           className="underline font-semibold"

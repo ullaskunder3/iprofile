@@ -25,7 +25,7 @@ import {
 // Swap these constants before publishing or after the 14-day beta wraps up.
 // ============================================================================
 const QA_REPORT_URL = "#qa-report-link"; // Bug report form or GitHub Issues template URL
-const QA_CONTACT_EMAIL = "mailto:qa@example.com"; // Contact email for QA questions / certificates
+const QA_CONTACT_EMAIL = "mailto:hello@xforbes.com"; // Contact email for QA questions / certificates
 
 type BetaContributor = {
   name: string;
@@ -816,7 +816,7 @@ export default function KomaProfilePage() {
                 </a>
                 <Link
                   href="/koma/privacy"
-                  className="inline-block border-2 border-black bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
+                  className="inline-block border-2 border-black bg-white text-black px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
                 >
                   {c.privacyLink}
                 </Link>
