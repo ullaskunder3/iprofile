@@ -81,6 +81,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: 'https://www.xforbes.com/koma/terms',
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.5,
+    },
+    {
       url: 'https://www.xforbes.com/plumb',
       lastModified: new Date(),
       changeFrequency: 'monthly',
