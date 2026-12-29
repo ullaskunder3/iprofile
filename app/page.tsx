@@ -138,7 +138,7 @@ export default function Home() {
                 Let&apos;s build or test something together.
               </h2>
               <p className="font-serif text-base md:text-lg text-neutral-700 max-w-2xl leading-relaxed m-0">
-                Have an idea, want to collaborate on a focused tool, or want to join our early beta testing team for KYMA? Pick the fastest way to connect.
+                Have an idea, want to collaborate on a focused tool, or want to join our early beta testing team for KOMA? Pick the fastest way to connect.
               </p>
             </div>
 
@@ -153,11 +153,11 @@ export default function Home() {
                 {t("common.actions.bookCall")} →
               </a>
               <a
-                href="/kyma"
+                href="/koma"
                 className="btn-outline"
                 style={{ padding: "0.75rem 1.5rem", fontSize: "0.75rem" }}
               >
-                Join KYMA Closed Beta →
+                Join KOMA Closed Beta →
               </a>
               <a
                 href="https://www.linkedin.com/in/ullaskunder/"

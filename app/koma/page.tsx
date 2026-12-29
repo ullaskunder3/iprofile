@@ -105,7 +105,7 @@ const COPY: Record<
   en: {
     statusTag: "Closed Beta · Test Release",
     stageBadge: "Google Play Closed Beta",
-    title: "KYMA",
+    title: "KOMA",
     subtitle: "Every line sings. A tactile falling-block arcade game.",
     desc: "Stack glossy squircle blocks, chain multi-line clears, and climb through endless 5-level phase shifts powered by real-time procedural Web Audio synthesis.",
     metrics: [
@@ -118,7 +118,7 @@ const COPY: Record<
     videoBadge: "Gameplay Preview",
     overviewTitle: "Crafted for the flow state",
     overviewBody1:
-      "KYMA pairs classic endless line-clearing arcade mechanics with a live procedural synthesizer. Every move, rotation, hard drop, and line clear generates real-time FM and filtered-noise audio with zero external sound files.",
+      "KOMA pairs classic endless line-clearing arcade mechanics with a live procedural synthesizer. Every move, rotation, hard drop, and line clear generates real-time FM and filtered-noise audio with zero external sound files.",
     overviewBody2:
       "Every 5 levels unlocks a new visual palette and deterministic Phase Modifier, shifting gravity curves, lock delays, and scoring bonuses as you climb from Drift to Zenith.",
     featuresTitle: "Core Mechanics & Tech",
@@ -198,51 +198,51 @@ const COPY: Record<
         'Stay opted in for all 14 days, play across 3–4 sessions, and submit at least 2 structured reports (device "pass" reports count if no major bugs are found).',
       receiveTitle: "What you receive",
       receiveItems: [
-        "A signed PDF Certificate of Contribution (Volunteer QA Tester — KYMA Closed Beta) with the 14-day dates and testing summary.",
-        "Public credit on the KYMA Beta QA Contributors list (with an optional GitHub or LinkedIn link).",
+        "A signed PDF Certificate of Contribution (Volunteer QA Tester — KOMA Closed Beta) with the 14-day dates and testing summary.",
+        "Public credit on the KOMA Beta QA Contributors list (with an optional GitHub or LinkedIn link).",
         "A short LinkedIn-ready bullet summary for your Volunteering or Projects section.",
       ],
       contributorsTitle: "Beta QA Contributors",
       contributorsSubtitle:
-        "Verified volunteer testers who completed the 14-day KYMA Closed Beta QA track.",
+        "Verified volunteer testers who completed the 14-day KOMA Closed Beta QA track.",
     },
     screens: [
       {
-        src: "/img/kyma/01_drift.png",
+        src: "/img/koma/01_drift.png",
         label: "Lv 1–4 · Drift",
-        alt: "KYMA Level 1 Drift phase gameplay",
+        alt: "KOMA Level 1 Drift phase gameplay",
       },
       {
-        src: "/img/kyma/02_pulse.png",
+        src: "/img/koma/02_pulse.png",
         label: "Lv 5–9 · Pulse",
-        alt: "KYMA Level 5 Pulse phase gameplay",
+        alt: "KOMA Level 5 Pulse phase gameplay",
       },
       {
-        src: "/img/kyma/04_resonance.png",
+        src: "/img/koma/04_resonance.png",
         label: "Lv 10–14 · Resonance",
-        alt: "KYMA Level 10 Resonance phase gameplay",
+        alt: "KOMA Level 10 Resonance phase gameplay",
       },
       {
-        src: "/img/kyma/05_prism.png",
+        src: "/img/koma/05_prism.png",
         label: "Lv 15–19 · Prism",
-        alt: "KYMA Level 15 Prism phase gameplay",
+        alt: "KOMA Level 15 Prism phase gameplay",
       },
       {
-        src: "/img/kyma/06_solaris.png",
+        src: "/img/koma/06_solaris.png",
         label: "Lv 20–24 · Solaris",
-        alt: "KYMA Level 20 Solaris phase gameplay",
+        alt: "KOMA Level 20 Solaris phase gameplay",
       },
       {
-        src: "/img/kyma/07_zenith.png",
+        src: "/img/koma/07_zenith.png",
         label: "Lv 25+ · Zenith",
-        alt: "KYMA Level 25 Zenith phase gameplay",
+        alt: "KOMA Level 25 Zenith phase gameplay",
       },
     ],
   },
   es: {
     statusTag: "Etapa de Despliegue de Prueba · Closed Testing",
     stageBadge: "Prueba Cerrada en Google Play",
-    title: "KYMA",
+    title: "KOMA",
     subtitle: "Cada línea canta. Un arcade táctil de bloques.",
     desc: "Apila bloques brillantes, encadena limpiezas múltiples y asciende por fases cada 5 niveles con síntesis procedural Web Audio en tiempo real.",
     metrics: [
@@ -255,7 +255,7 @@ const COPY: Record<
     videoBadge: "Vista Previa",
     overviewTitle: "Diseñado para el estado de flujo",
     overviewBody1:
-      "KYMA combina mecánicas arcade clásicas con un sintetizador procedural en vivo. Cada movimiento, rotación y caída genera audio en tiempo real sin archivos de sonido externos.",
+      "KOMA combina mecánicas arcade clásicas con un sintetizador procedural en vivo. Cada movimiento, rotación y caída genera audio en tiempo real sin archivos de sonido externos.",
     overviewBody2:
       "Cada 5 niveles desbloquea una nueva paleta visual y un modificador de fase determinista desde Drift hasta Zenith.",
     featuresTitle: "Mecánicas y Tecnología",
@@ -335,27 +335,27 @@ const COPY: Record<
         'Mantente inscrito los 14 días, juega en 3–4 sesiones y envía al menos 2 reportes estructurados (cuentan reportes de dispositivo "sin fallos" si no encuentras errores graves).',
       receiveTitle: "Qué recibes",
       receiveItems: [
-        "Certificado PDF firmado de Contribución (Volunteer QA Tester — KYMA Closed Beta) con las fechas de los 14 días y resumen de pruebas.",
-        "Crédito público en la lista KYMA Beta QA Contributors (con enlace opcional a GitHub o LinkedIn).",
+        "Certificado PDF firmado de Contribución (Volunteer QA Tester — KOMA Closed Beta) con las fechas de los 14 días y resumen de pruebas.",
+        "Crédito público en la lista KOMA Beta QA Contributors (con enlace opcional a GitHub o LinkedIn).",
         "Un resumen breve listo para LinkedIn en tu sección de Voluntariado o Proyectos.",
       ],
       contributorsTitle: "Colaboradores de QA Beta",
       contributorsSubtitle:
-        "Evaluadores voluntarios verificados que completaron la ruta de 14 días de KYMA.",
+        "Evaluadores voluntarios verificados que completaron la ruta de 14 días de KOMA.",
     },
     screens: [
-      { src: "/img/kyma/01_drift.png", label: "Nv 1–4 · Drift", alt: "KYMA Drift" },
-      { src: "/img/kyma/02_pulse.png", label: "Nv 5–9 · Pulse", alt: "KYMA Pulse" },
-      { src: "/img/kyma/04_resonance.png", label: "Nv 10–14 · Resonance", alt: "KYMA Resonance" },
-      { src: "/img/kyma/05_prism.png", label: "Nv 15–19 · Prism", alt: "KYMA Prism" },
-      { src: "/img/kyma/06_solaris.png", label: "Nv 20–24 · Solaris", alt: "KYMA Solaris" },
-      { src: "/img/kyma/07_zenith.png", label: "Nv 25+ · Zenith", alt: "KYMA Zenith" },
+      { src: "/img/koma/01_drift.png", label: "Nv 1–4 · Drift", alt: "KOMA Drift" },
+      { src: "/img/koma/02_pulse.png", label: "Nv 5–9 · Pulse", alt: "KOMA Pulse" },
+      { src: "/img/koma/04_resonance.png", label: "Nv 10–14 · Resonance", alt: "KOMA Resonance" },
+      { src: "/img/koma/05_prism.png", label: "Nv 15–19 · Prism", alt: "KOMA Prism" },
+      { src: "/img/koma/06_solaris.png", label: "Nv 20–24 · Solaris", alt: "KOMA Solaris" },
+      { src: "/img/koma/07_zenith.png", label: "Nv 25+ · Zenith", alt: "KOMA Zenith" },
     ],
   },
   fr: {
     statusTag: "Phase de Déploiement Test · Closed Testing",
     stageBadge: "Test Fermé Google Play",
-    title: "KYMA",
+    title: "KOMA",
     subtitle: "Chaque ligne chante. Jeu d'arcade tactile.",
     desc: "Empilez des blocs brillants, enchaînez les lignes et progressez à travers des phases évolutives propulsées par la synthèse Web Audio en temps réel.",
     metrics: [
@@ -368,7 +368,7 @@ const COPY: Record<
     videoBadge: "Aperçu Vidéo",
     overviewTitle: "Conçu pour l'état de flow",
     overviewBody1:
-      "KYMA associe le gameplay arcade classique à un synthétiseur procédural en direct. Chaque action génère un son FM en temps réel sans aucun fichier audio externe.",
+      "KOMA associe le gameplay arcade classique à un synthétiseur procédural en direct. Chaque action génère un son FM en temps réel sans aucun fichier audio externe.",
     overviewBody2:
       "Tous les 5 niveaux, une nouvelle palette visuelle et un modificateur de phase déterministe se débloquent, de Drift à Zenith.",
     featuresTitle: "Mécaniques & Architecture",
@@ -448,8 +448,8 @@ const COPY: Record<
         "Restez inscrit pendant les 14 jours, jouez sur 3–4 sessions et envoyez au moins 2 rapports structurés (les rapports « RAS » comptent).",
       receiveTitle: "Ce que vous recevez",
       receiveItems: [
-        "Un Certificat de Contribution PDF signé (Volunteer QA Tester — KYMA Closed Beta) avec les dates des 14 jours et un résumé.",
-        "Une mention publique dans la liste KYMA Beta QA Contributors (avec lien GitHub ou LinkedIn optionnel).",
+        "Un Certificat de Contribution PDF signé (Volunteer QA Tester — KOMA Closed Beta) avec les dates des 14 jours et un résumé.",
+        "Une mention publique dans la liste KOMA Beta QA Contributors (avec lien GitHub ou LinkedIn optionnel).",
         "Un court résumé prêt pour LinkedIn dans votre section Bénévolat ou Projets.",
       ],
       contributorsTitle: "Contributeurs QA Bêta",
@@ -457,18 +457,18 @@ const COPY: Record<
         "Testeurs bénévoles vérifiés ayant complété le parcours QA de 14 jours.",
     },
     screens: [
-      { src: "/img/kyma/01_drift.png", label: "Niv 1–4 · Drift", alt: "KYMA Drift" },
-      { src: "/img/kyma/02_pulse.png", label: "Niv 5–9 · Pulse", alt: "KYMA Pulse" },
-      { src: "/img/kyma/04_resonance.png", label: "Niv 10–14 · Resonance", alt: "KYMA Resonance" },
-      { src: "/img/kyma/05_prism.png", label: "Niv 15–19 · Prism", alt: "KYMA Prism" },
-      { src: "/img/kyma/06_solaris.png", label: "Niv 20–24 · Solaris", alt: "KYMA Solaris" },
-      { src: "/img/kyma/07_zenith.png", label: "Niv 25+ · Zenith", alt: "KYMA Zenith" },
+      { src: "/img/koma/01_drift.png", label: "Niv 1–4 · Drift", alt: "KOMA Drift" },
+      { src: "/img/koma/02_pulse.png", label: "Niv 5–9 · Pulse", alt: "KOMA Pulse" },
+      { src: "/img/koma/04_resonance.png", label: "Niv 10–14 · Resonance", alt: "KOMA Resonance" },
+      { src: "/img/koma/05_prism.png", label: "Niv 15–19 · Prism", alt: "KOMA Prism" },
+      { src: "/img/koma/06_solaris.png", label: "Niv 20–24 · Solaris", alt: "KOMA Solaris" },
+      { src: "/img/koma/07_zenith.png", label: "Niv 25+ · Zenith", alt: "KOMA Zenith" },
     ],
   },
   zh: {
     statusTag: "测试部署阶段 · 封闭测试 (Closed Testing)",
     stageBadge: "Google Play 封闭测试",
-    title: "KYMA",
+    title: "KOMA",
     subtitle: "每一行都在歌唱，触感十足的方块街机游戏。",
     desc: "堆叠光泽方块、连续消行，并在实时程序化 Web Audio 合成音效的驱动下，穿越每 5 级一次的阶段视觉蜕变。",
     metrics: [
@@ -481,7 +481,7 @@ const COPY: Record<
     videoBadge: "实机预览",
     overviewTitle: "为心流状态而打造",
     overviewBody1:
-      "KYMA 将经典无尽消行玩法与实时程序化合成器相结合。每次移动、旋转、硬降与消行都由 FM 合成与滤波噪声实时生成，零外部音频文件。",
+      "KOMA 将经典无尽消行玩法与实时程序化合成器相结合。每次移动、旋转、硬降与消行都由 FM 合成与滤波噪声实时生成，零外部音频文件。",
     overviewBody2:
       "每提升 5 级都会解锁全新的视觉主题与阶段机制修正，从 Drift 一路攀升至 Zenith。",
     featuresTitle: "核心玩法与技术",
@@ -559,25 +559,25 @@ const COPY: Record<
         "全程保持加入测试满 14 天，至少游玩 3–4 次，并提交至少 2 份结构化报告（若未发现严重问题，提交设备“通过”报告同样计入）。",
       receiveTitle: "你将获得",
       receiveItems: [
-        "签署的 PDF 贡献证书（Volunteer QA Tester — KYMA Closed Beta），附带 14 天周期与测试摘要。",
-        "在 KYMA Beta QA Contributors 名单中公开署名（可选附带 GitHub 或 LinkedIn 链接）。",
+        "签署的 PDF 贡献证书（Volunteer QA Tester — KOMA Closed Beta），附带 14 天周期与测试摘要。",
+        "在 KOMA Beta QA Contributors 名单中公开署名（可选附带 GitHub 或 LinkedIn 链接）。",
         "一段可直接用于 LinkedIn 志愿经历或项目经历的简明亮点描述。",
       ],
       contributorsTitle: "Beta QA 贡献者",
-      contributorsSubtitle: "已完成 14 天 KYMA 封闭测试 QA 路线的认证志愿测试者。",
+      contributorsSubtitle: "已完成 14 天 KOMA 封闭测试 QA 路线的认证志愿测试者。",
     },
     screens: [
-      { src: "/img/kyma/01_drift.png", label: "Lv 1–4 · Drift", alt: "KYMA Drift" },
-      { src: "/img/kyma/02_pulse.png", label: "Lv 5–9 · Pulse", alt: "KYMA Pulse" },
-      { src: "/img/kyma/04_resonance.png", label: "Lv 10–14 · Resonance", alt: "KYMA Resonance" },
-      { src: "/img/kyma/05_prism.png", label: "Lv 15–19 · Prism", alt: "KYMA Prism" },
-      { src: "/img/kyma/06_solaris.png", label: "Lv 20–24 · Solaris", alt: "KYMA Solaris" },
-      { src: "/img/kyma/07_zenith.png", label: "Lv 25+ · Zenith", alt: "KYMA Zenith" },
+      { src: "/img/koma/01_drift.png", label: "Lv 1–4 · Drift", alt: "KOMA Drift" },
+      { src: "/img/koma/02_pulse.png", label: "Lv 5–9 · Pulse", alt: "KOMA Pulse" },
+      { src: "/img/koma/04_resonance.png", label: "Lv 10–14 · Resonance", alt: "KOMA Resonance" },
+      { src: "/img/koma/05_prism.png", label: "Lv 15–19 · Prism", alt: "KOMA Prism" },
+      { src: "/img/koma/06_solaris.png", label: "Lv 20–24 · Solaris", alt: "KOMA Solaris" },
+      { src: "/img/koma/07_zenith.png", label: "Lv 25+ · Zenith", alt: "KOMA Zenith" },
     ],
   },
 };
 
-export default function KymaProfilePage() {
+export default function KomaProfilePage() {
   const { locale } = useI18n();
   const c = COPY[(locale as Locale) in COPY ? (locale as Locale) : "en"];
 
@@ -615,8 +615,8 @@ export default function KymaProfilePage() {
           </div>
 
           <Image
-            src="/img/kyma/icon.png"
-            alt="KYMA App Icon"
+            src="/img/koma/icon.png"
+            alt="KOMA App Icon"
             width={88}
             height={88}
           />
@@ -636,7 +636,7 @@ export default function KymaProfilePage() {
           {/* Closed Beta Action Links */}
           <div className="flex flex-wrap items-center justify-center gap-3 mt-1">
             <a
-              href="https://play.google.com/apps/testing/com.xforbs.kyma"
+              href="https://play.google.com/apps/testing/com.xforbs.koma"
               target="_blank"
               rel="noopener noreferrer"
               className="border-2 border-black bg-black text-white px-5 py-2.5 text-xs font-mono font-bold uppercase tracking-wider shadow-[4px_4px_0px_0px_rgba(0,0,0,0.25)] hover:bg-neutral-800 transition-colors"
@@ -644,7 +644,7 @@ export default function KymaProfilePage() {
               {c.optInLabel}
             </a>
             <a
-              href="https://play.google.com/store/apps/details?id=com.xforbs.kyma"
+              href="https://play.google.com/store/apps/details?id=com.xforbs.koma"
               target="_blank"
               rel="noopener noreferrer"
               className="border-2 border-black bg-white text-black px-5 py-2.5 text-xs font-mono font-bold uppercase tracking-wider shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-black hover:text-white transition-colors"
@@ -799,7 +799,7 @@ export default function KymaProfilePage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <a
-                  href="https://play.google.com/apps/testing/com.xforbs.kyma"
+                  href="https://play.google.com/apps/testing/com.xforbs.koma"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block border-2 border-black bg-black text-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-neutral-800 transition-colors"
@@ -807,7 +807,7 @@ export default function KymaProfilePage() {
                   {c.optInLabel}
                 </a>
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.xforbs.kyma"
+                  href="https://play.google.com/store/apps/details?id=com.xforbs.koma"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block border-2 border-black bg-white text-black px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
@@ -815,7 +815,7 @@ export default function KymaProfilePage() {
                   {c.playStoreLabel}
                 </a>
                 <Link
-                  href="/kyma/privacy"
+                  href="/koma/privacy"
                   className="inline-block border-2 border-black bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider hover:bg-black hover:text-white transition-colors"
                 >
                   {c.privacyLink}

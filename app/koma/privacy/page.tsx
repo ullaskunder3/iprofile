@@ -2,19 +2,19 @@ import React from "react";
 import LegalPage from "../../components/LegalPage";
 
 export const metadata = {
-  title: "Privacy Policy | KYMA",
+  title: "Privacy Policy | KOMA - Stack Pulse",
   description:
-    "Privacy policy and data handling details for the KYMA Android and web arcade game.",
+    "Privacy policy and data handling details for the KOMA - Stack Pulse Android and web arcade game.",
 };
 
-export default function KymaPrivacyPolicy() {
+export default function KomaPrivacyPolicy() {
   return (
-    <LegalPage title="KYMA Privacy Policy" lastUpdated="December 16, 2026">
+    <LegalPage title="KOMA Privacy Policy" lastUpdated="December 29, 2026">
       <p>
-        KYMA (&quot;the App&quot;, package ID <code>com.xforbs.kyma</code>) is a
-        falling-block arcade game built for Android and the web. Your privacy is
-        important to us, and KYMA is designed to work without collecting
-        personal information.
+        KOMA - Stack Pulse (&quot;the App&quot;, package ID{" "}
+        <code>com.xforbs.koma</code>) is a falling-block arcade game built for
+        Android and the web. Your privacy is important to us, and KOMA is
+        designed to work without collecting personal information.
       </p>
 
       <h2>1. Information We Collect</h2>
@@ -24,17 +24,17 @@ export default function KymaPrivacyPolicy() {
         </strong>
       </p>
       <p>
-        KYMA does not require an account, login, or registration. The App
+        KOMA does not require an account, login, or registration. The App
         includes no third-party advertising SDKs, no behavioral analytics, and no
         user tracking.
       </p>
 
       <h2>2. Local Device Storage</h2>
       <p>
-        KYMA stores your local high score (<code>kyma_best_score</code>) and
-        audio/mute preferences strictly on your device using browser{" "}
-        <code>localStorage</code>. This data never leaves your device and is
-        removed if you clear app data or uninstall the App.
+        KOMA stores your local high score, lives timer state (
+        <code>koma_lives</code>), and audio/mute preferences strictly on your
+        device using browser <code>localStorage</code>. This data never leaves
+        your device and is removed if you clear app data or uninstall the App.
       </p>
 
       <h2>3. Device Features &amp; Permissions</h2>
@@ -57,15 +57,15 @@ export default function KymaPrivacyPolicy() {
 
       <h2>4. Third-Party Services</h2>
       <p>
-        KYMA does not share user data with third parties. When loaded on the web
+        KOMA does not share user data with third parties. When loaded on the web
         or in WebView, standard font stylesheets may be requested from Google
         Fonts or Fontshare; no personal identifiers are attached by the App.
       </p>
 
       <h2>5. Contact</h2>
       <p>
-        If you have questions about this Privacy Policy or KYMA&apos;s closed
-        testing program, you can reach us via{" "}
+        If you have questions about this Privacy Policy or KOMA&apos;s release,
+        you can reach us via{" "}
         <a
           href="https://www.xforbes.com"
           className="underline font-semibold"

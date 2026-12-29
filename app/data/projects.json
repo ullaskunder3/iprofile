@@ -1,15 +1,15 @@
 [
     {
-        "id": "kyma",
-        "title": "KYMA",
+        "id": "koma",
+        "title": "KOMA - Stack Pulse",
         "tagline": "Every Line Sings. Tactile Falling-Block Arcade Game",
         "description": "A refined falling-block arcade game with 100% procedural Web Audio synthesis, 6 endless 5-level phase modifiers, and native Android haptics.",
         "year": 2026,
         "role": "Creator / Lead Developer",
         "status": "in-review",
         "stats": "Closed Beta · Test Release",
-        "liveUrl": "/kyma",
-        "optInUrl": "https://play.google.com/apps/testing/com.xforbs.kyma",
+        "liveUrl": "/koma",
+        "optInUrl": "https://play.google.com/apps/testing/com.xforbs.koma",
         "repoUrl": null,
         "achievements": [
             "100% procedural Web Audio API sound engine using FM synthesis and filtered noise transients",
@@ -28,20 +28,20 @@
         "details": "An early test release before our main title — currently in Google Play Closed Beta. Every move, rotation, and line clear is synthesized in real time via the Web Audio API with zero external audio files, paired with 5-level phase shifts and haptic feedback.",
         "gallery": [
             {
-                "src": "/img/kyma/01_overview_landscape.png",
-                "alt": "KYMA Overview Landscape"
+                "src": "/img/koma/01_overview_landscape.png",
+                "alt": "KOMA Overview Landscape"
             },
             {
-                "src": "/img/kyma/01_drift.png",
-                "alt": "KYMA Drift Phase"
+                "src": "/img/koma/01_drift.png",
+                "alt": "KOMA Drift Phase"
             },
             {
-                "src": "/img/kyma/02_pulse.png",
-                "alt": "KYMA Pulse Phase"
+                "src": "/img/koma/02_pulse.png",
+                "alt": "KOMA Pulse Phase"
             },
             {
-                "src": "/img/kyma/07_zenith.png",
-                "alt": "KYMA Zenith Phase"
+                "src": "/img/koma/07_zenith.png",
+                "alt": "KOMA Zenith Phase"
             }
         ]
     },

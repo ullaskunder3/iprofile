@@ -69,13 +69,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
-      url: 'https://www.xforbes.com/kyma',
+      url: 'https://www.xforbes.com/koma',
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
-      url: 'https://www.xforbes.com/kyma/privacy',
+      url: 'https://www.xforbes.com/koma/privacy',
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.5,

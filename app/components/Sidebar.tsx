@@ -129,7 +129,7 @@ export default function Sidebar() {
     { label: "Kanade", href: "/kanade", icon: Sparkles },
     { label: "Pin-Tube", href: "/pin-tube", icon: Pin },
     { label: "SkipFlow", href: "/skipflow", icon: FastForward },
-    { label: "KYMA", href: "/kyma", icon: Waves },
+    { label: "KOMA", href: "/koma", icon: Waves },
     { label: "PhysDaily", href: "/phys-daily", icon: Zap },
   ];
 

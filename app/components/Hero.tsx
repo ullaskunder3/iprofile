@@ -21,7 +21,7 @@ const journals = [
   },
 ];
 
-const FEATURED_PROJECTS = ["kyma", "pin-tube", "mypropad", "kanade"];
+const FEATURED_PROJECTS = ["koma", "pin-tube", "mypropad", "kanade"];
 
 export default function Hero() {
   const { t: contextT } = useI18n();
